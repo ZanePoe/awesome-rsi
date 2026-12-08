@@ -4,6 +4,7 @@
 > 零虚构声明：收录条目全部取自输入快照，未从记忆新增条目；全部链接本轮实测核验（GitHub 条目经 api.github.com REST 端点字段实测，直链经 curl -w 状态码实测，字段逐字节转录自工具输出，见 `data/catalog-audit.json`）；[Archived] = 最近 push 早于 2024-11-28（超过 2 年）或 API archived=true。
 > 合集类型收录涵盖三类：开源项目 / 论文 / 技术方案；同一项目的论文与官方代码仓分列收录、各计一次（如 DGM、SEAL、ACE、ADAS、STaR）。
 > 本清单条目元数据采用 CC0-1.0 发布，各收录仓库与论文遵循其自身开源许可。
+🌐 **简体中文** · [English](locales/en/README.md) · [Español](locales/es/README.md) · [Français](locales/fr/README.md) · [हिन्दी](locales/hi/README.md)
 
 ## Contents
 
@@ -15,7 +16,7 @@
 - [相关合集](#相关合集)
 - [博客与讨论](#博客与讨论)
 - [待核验](#待核验)
-- [核验说明与必交项](#核验说明与必交项)
+- [核验说明](#核验说明)
 
 ## 综述与理论奠基
 
