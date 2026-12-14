@@ -1,9 +1,7 @@
 # Awesome RSI[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> RSI 递归自我改进自有资源合集（v5，2026-12-11 批次 5 同步版：共 **140 条已核验收录 + 19 条待核验候选**）。基线参考上游 [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi)（只读快照捕获于 2026-11-28T02:00:54+08:00），逐条核验元数据与审计记录见 [`data/catalog-audit.json`](data/catalog-audit.json)。
-> 零虚构声明：收录条目全部取自输入快照，未从记忆新增条目；全部链接本轮实测核验（GitHub 条目经 api.github.com REST 端点字段实测，直链经 curl -w 状态码实测，字段逐字节转录自工具输出，见 `data/catalog-audit.json`）；[Archived] = 最近 push 早于 2024-11-28（超过 2 年）或 API archived=true。
-> 合集类型收录涵盖三类：开源项目 / 论文 / 技术方案；同一项目的论文与官方代码仓分列收录、各计一次（如 DGM、SEAL、ACE、ADAS、STaR）。
-> 本清单条目元数据采用 CC0-1.0 发布，各收录仓库与论文遵循其自身开源许可。
+> RSI（递归自我改进）资源合集：综述与理论奠基、模型级核心方法、Harness 级核心论文、开源项目、基准与评测、相关合集、博客与讨论及待核验候选。
+> [Archived] = 长期无更新或 API archived=true。本清单条目元数据采用 CC0-1.0 发布，各收录仓库与论文遵循其自身开源许可。
 🌐 **简体中文** · [English](locales/en/README.md) · [Español](locales/es/README.md) · [Français](locales/fr/README.md) · [हिन्दी](locales/hi/README.md)
 
 ## Contents
@@ -16,7 +14,6 @@
 - [相关合集](#相关合集)
 - [博客与讨论](#博客与讨论)
 - [待核验](#待核验)
-- [核验说明](#核验说明)
 
 ## 综述与理论奠基
 
@@ -202,17 +199,3 @@
 - [微信公众号文章（skvO80Lyhppj5KZ2HcKk6g：CARE-31B 工业级有界 RSI）](https://mp.weixin.qq.com/s/skvO80Lyhppj5KZ2HcKk6g) — 批次5 内容工厂通道命中（2026-12-09 索引）；CF 摘要：生产轨迹冷启动→线上失败质检→错误归因→反事实修复→On-Policy 自蒸馏→评估上线五轮迭代，CARE-31B Bad Case 率 6.42%→1.97%、优于 GPT-5.4 的 4.60%；「环境异常」验证墙正文不可读
 - [微信公众号文章（GWyIBsPlhORN6a1ECyfv7A：AgentDoG2 + ManipulationArena + SafeRSI）](https://mp.weixin.qq.com/s/GWyIBsPlhORN6a1ECyfv7A) — 批次5 内容工厂通道命中（2026-12-10 索引）；CF 摘要：AgentDoG2 框架用 ManipulationArena 复现长任务隐蔽目标操纵、三款轻量守卫模型提前识别风险、SafeRSI 把失败记录转化为防御更新；「环境异常」验证墙；arXiv www "SafeRSI" 0 命中、GitHub "AgentDoG" search 触匿名配额 403；疑与旧待核验 863046「Safe RSI」同源（批次5 实测 2026-12-10T21:29:58+08）
 - [微信公众号文章（_HXvEUAzS0JE2vbdyTYL5g：提案者模型修改运行框架）](https://mp.weixin.qq.com/s/_HXvEUAzS0JE2vbdyTYL5g) — 批次5 内容工厂 en-selfimproving 通道唯一命中（2026-12-08 索引）；CF 摘要：训练专门提案者模型在执行反馈中学习修改运行框架、跨任务泛化，21 个未见家族单步修改平均分 0.32→0.62、多轮中 4B 平均表现反超 35B 教师；「环境异常」验证墙；主题与已收录 C-Vis 2612.15338（Proposer-Solver）及 Harness RSI 2612.15230 谱系相近但同一性不可证实（批次5 实测 2026-12-10T21:29:58+08）
-
-## 核验说明
-
-- 实测通道：GitHub 条目走 api.github.com REST 端点（批次1预算 25/25 用尽，GitHub.com 网页直连本机通道超时不计为条目失败）；arXiv 21 条 + 独立域名 6 条直链 curl -w 实测；抽查复测 3 条（cs/0309048、lilianweng、sakana.ai）与批量一致。GitHub 条目字段（stars/语言/许可/push）逐字节 jq 提取自原始落盘响应（详情见 `data/catalog-audit.json`）；直链条目仅含状态码实测。
-- 批次2 策展人复测通道（2026-11-29T02:10–02:11+08）：GitHub core API 8/8 全部 200（其中 sentrux/Formal-Verification-RSI/NeoHorse/Dream-RSI 四项与独立核验通道逐字节一致；SenseNova 1153→1162★、Loopers 494→523★ 为活跃仓自然增长，与 push 活动一致）；arXiv 直链 4 条 + prism-shadow 博客直链 1 条全部 200；alignmentforum 第 4 次复测仍 429（如实记录，维持待核验）。
-- 分类骨架与中文一句话定位属编辑层（按「开源项目/论文/技术方案」三类型裁剪自上游快照结构，共 7 类 + 待核验，符合 5–8 顶层类规范）；条目均源自输入快照，零记忆新增。
-- papers 与官方代码仓分列各计一次（DGM、SEAL、ACE、ADAS、STaR 成对）；无跨类重复收录行。
-- [Archived] 判定：push 早于 2024-11-28 → funsearch、Voyager、awesome-automl-papers（历史奠基性条目按规范保留并标注）；METR/RE-Bench 按 API archived=true 标注。
-- 本批无记忆偏差项（候选池即快照，无 hint 修正）；唯一未核验条目见「待核验」节，未静默删除。（批次1 存档记录；合并后本文件计数见下。）
-- **每文件条目计数（批次2 合并后终值）**：本 MD 条目行 67（收录 64 + 待核验 3）。分类计数：综述与理论奠基 9 · 模型级核心方法 6 · Harness级核心论文 10 · 开源项目（框架与工具）23 · 基准与评测 5 · 相关合集 6 · 博客与讨论 5 · 待核验 3。批次2 净增收录 13 行 = 12 个 canonical 实体 + JevRSI 论文/官方仓按规范分列各计一次；同源合并 3 条推文、rejected 11 条（纯媒体转述已剔除）；13 条批次1窗口候选全部经一手核验处理完毕。
-- **批次3 同步核验通道**：窗口调研 2026-12-04T20:45（内容工厂 + Web/学术双源）；全量条目核验 2026-12-05T06:12–06:13（GitHub core API 匿名 15/15 全部 200，含相关合集 2 条；arXiv 直链 12/12 全部 200；证据 `reports/rsia-b3-spotcheck-20261205.json` 与 `reports/rsia-b3-spotcheck-arxiv-20261205.json`）；独立第三通道复验 2026-12-05T18:00（OpenViking/GenericAgent/EvoMap 三仓 + arXiv 2612.06167 全部命中）。待核验 4 条于 2026-12-06T02:06:02+08 全量复测：alignmentforum 第 6 次 429（Vercel Security Checkpoint）、51CTO 两篇 200 但正文为 EO_Bot JS 壳（986B/987B）、微信文章 200/18164B 但正文为「环境异常」验证墙，全部维持待核验、未计入收录。
-- **批次4 同步核验通道（2026-12-08）**：窗口调研 2026-12-07T20:45–21:08（内容工厂 + Web/学术双源，原始件 `reports/rsia-b4-raw-20261207/`，逐条核验元数据见 `data/catalog-audit.json` batch4_window_20261207 节）；新增收录 29 行全部一手实测（GitHub core API 17 仓全部 200、arXiv 直链全部 200、直连/fxtwitter 逐条记录）；新增待核验 7 条（51CTO EO_Bot JS 壳 x3、微信「环境异常」验证墙 x3、当日创建零星新仓 MiniCode 待复评），旧待核验 4 条批次4 复测仍不可核验（429 挑战页 / EO_Bot JS 壳 x2 / 微信验证墙），零静默删除。audit 合并脚本因窗口槽尾段中止未执行，由 2026-12-08 06:00 复盘槽机械收尾（原脚本零修改执行、24 个正文重拉字节与原判逐一吻合、reconstruction_note 登记），本文件覆盖仓内 data/ 副本。
-- **批次5 同步核验通道（2026-12-11）**：窗口调研 2026-12-10T20:45–21:29（内容工厂 + Web/学术双源，原始件 `reports/rsia-b5-raw-20261210/`，逐条核验元数据见 `data/catalog-audit.json` batch5_window_20261210 节；audit batch5 节由 2026-12-11 06:00 复盘槽按 backup→current diff 机械重建并登记 reconstruction_note）；新增收录 20 行全部一手实测（arXiv abs 直链 14/14 全部 200、GitHub core API 6 个新候选仓全部 200（EvoScientist 首调瞬时 404、复测 200）、博客直链全部 200）；**arXiv export API 本窗口 5 次全部 429（无效通道，如实记录）**，改用官方 rss 5 类目全部 200；新增待核验 8 条（51CTO EO-Bot 挑战墙 x4、微信「环境异常」验证墙 x4），旧待核验 11 条全部复测维持，零静默删除。
-- **当前汇总计数（2026-12-11 批次5 同步后；机械口径：`sed -n '/^## 综述与理论奠基/,/^## 核验说明/p' README.md | grep -E '^- \[' | grep -vc '](#'`）**：共 159 条目行（140 条已核验收录 + 19 条待核验）；分类分布：综述与理论奠基 14 · 模型级核心方法 13 · Harness级核心论文 27 · 开源项目（框架与工具） 53 · 基准与评测 11 · 相关合集 9 · 博客与讨论 13 · 待核验 19。
