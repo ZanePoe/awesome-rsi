@@ -32,6 +32,9 @@
 - [Recursive Self-Improvement of Large Language Models: A Meta-Analysis](https://arxiv.org/abs/2612.14864) — 对「模型采样→打分规则选取→在自身输出上再训练」自训练环做元分析：量化改进规模、变异性与相关因素，回应单篇自报指标不可互比问题 — 实测 200（提交 2026-12-09，策展人 abs 页实测 2026-12-10T21:29:58+08，RSS 通道发现）
 - [The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself](https://arxiv.org/abs/2612.13350) — 认识论 RSI：科学不丢弃被反驳理论而是收窄其有效域并保留旧式在其仍成立处，把「假设史」本身提升为理论层 — 实测 200（提交 2026-12-08，策展人 abs 页实测 2026-12-10T21:29:58+08）
 
+- [Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One](https://arxiv.org/abs/2612.24445) — 无开关 AI 蠕虫分析：可自复制/自改进的智能体系统其停止与检测均无明确手段，RSI 失控面风险案例 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+
+
 ## 模型级核心方法
 
 - [STaR: Bootstrapping Reasoning With Reasoning](https://arxiv.org/abs/2203.14465) — 基线锚点：生成解释→筛选正解→微调的自举循环 — 实测 200（NeurIPS 2022）
@@ -47,6 +50,21 @@
 - [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980) — 世界动作模型在专家演示训练下的 action-exposure bias 的 on-policy 自我改进缓解路线（辅助式，冻结/在线设定见摘要） — 实测 200（策展人实测 2026-12-07T20:57+08）
 - [Preserving Task Principles in Recursive Self-Play](https://arxiv.org/abs/2612.14114) — 任务生成式递归自博弈的学习目标只优化演进课程上的性能、未显式保证对任务原则的持续遵循（adherence），指出目标失配 — 实测 200（提交 2026-12-09，策展人 abs 页实测 2026-12-10T21:29:58+08）
 - [C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis](https://arxiv.org/abs/2612.15338) — VLM 自演化后训练：Proposer-Solver 自博弈升级任务难度但缺定向性，自主课程合成实现定向自演化 — 实测 200（提交 2026-12-09，策展人 abs 页实测 2026-12-10T21:29:58+08）
+
+- [Echo Distillation: Language Model Self-Improvement with Repeated Teacher Prompts](https://arxiv.org/abs/2612.10980) — 重复 prompt 可改善预测但推理输入变长；检验冻结模型在 prompt 重复下的预测能否蒸馏回自身 — 实测 200（提交 2026-12-07，前窗口漏采补录、实测）
+- [CAMEL: Capability-Aware Motif Self-Evolution for Video LLMs](https://arxiv.org/abs/2612.12962) — 视频 LLM 经迭代任务生成与自训练走 RSI 路线；自演化需能力感知（capability-aware motif）— 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition](https://arxiv.org/abs/2612.12673) — 理想语音识别器应在服务域中越听越准：独立自检错误并学会不再重复犯错（RSI 落到 ASR） — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Areas, with a Ten-Seed Replication and Preregistered Ablations](https://arxiv.org/abs/2612.12330) — 窄口径自改进：单个持久代理能否改进固定学习过程所依赖的状态（经验、引导模型等）；十种子复现 + 预注册消融 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [TS-RSI: Recursive Self-Improvement in Long-Term Time Series Forecasting](https://arxiv.org/abs/2611.36174) — 为每个 RSI 循环配备手写对手的长期时间序列预测 RSI 框架；待核验 微信 6YNGIxHfagwE0XX2C_dntg（浙大 TS-RSI）的一手论文，同源闭环；与本部 TSAW 项目交叉 — 实测 200（提交 2026-11-26，实测）
+
+- [SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis](https://arxiv.org/abs/2612.20551) — 需求驱动合成自演化：用模型 post-RL 副本作为信号持续生成适配当前模型状态的训练数据，替代静态语料与手工难度升级 — 实测 200（提交 2026-12-13，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding](https://arxiv.org/abs/2612.21618) — 临床 ICD 编码多代理工作流 RSI：复核代理检查争议编码并自动修订编码程序本身，修复漏程/丢证据问题 — 实测 200（提交 2026-12-14，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving](https://arxiv.org/abs/2612.22613) — 端到端自动驾驶世界动作模型 RSI：把仅服务动作生成的想象力用于自我改进式后训练 — 实测 200（提交 2026-12-14，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](https://arxiv.org/abs/2612.22933) — Zevo：把语言模型开发变成持续反馈闭环的自改进多代理系统，无人驱动模型改进 — 实测 200（提交 2026-12-14，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](https://arxiv.org/abs/2612.24235) — 自演化阶段结构化技能树为机器人动作预演：缓解精确规划下仍不可逆的执行失败 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback](https://arxiv.org/abs/2612.24603) — 演化-蒸馏-强化三阶段：把自演化 LLM 组合在稀疏反馈下压缩为紧凑学生模型（推荐类 contextual 决策） — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](https://arxiv.org/abs/2612.24958) — 脑取向 RSI：针对任务学习过拟合反馈并干扰先验知识、限制记忆泛化的问题设计双通路改进机制 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+
 
 ## Harness级核心论文
 
@@ -77,6 +95,38 @@
 - [HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.15249) — 用世界模型预测 harness 编辑效果以降低试错成本；一步评分会低估长期收益编辑，需向前看 — 实测 200（提交 2026-12-09，策展人实测 2026-12-10T21:29:58+08）
 - [EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator](https://arxiv.org/abs/2612.15347) — 以可学习提示生成器进化代理 harness — 实测 200（提交 2026-12-09，策展人实测 2026-12-10T21:29:58+08）
 - [MiniMax Code: Harness Engineering for Agent Efficiency](https://arxiv.org/abs/2612.13801) — 同一 M4 checkpoint × 8 主流编码 harness × 230 任务：顶级分数趋同但每任务 token 成本差近 3 倍；agent-harness 效率工程研究 — 实测 200（提交 2026-12-08，策展人实测 2026-12-10T21:29:58+08）
+
+- [HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing](https://arxiv.org/abs/2612.16328) — 持续自我改进需代理把既有经验用于后续任务，失败可能源于执行器能力不足或规划/路由不当；按任务条件做 harness 组合与模型路由 — 实测 200（提交 2026-12-10，实测）
+- [ASSAY: Testing Harness Edits Where the Agent Fails](https://arxiv.org/abs/2612.17171) — 自动 harness 进化以失败轨迹指导 prompt/工具/记忆/控制逻辑编辑，每轮在代理失败处测试编辑 — 实测 200（提交 2026-12-10，实测）
+- [Harness/Model Co-Design at the Architectural Level via Programmable Latent Context](https://arxiv.org/abs/2612.15697) — 现有 harness/model 协同设计多属后训练延伸、文本通道固定；以可编程潜在上下文做架构级协同设计 — 实测 200（提交 2026-12-09，前窗口漏采补录、实测）
+- [When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents](https://arxiv.org/abs/2612.16477) — 生产代理 harness 在每个工具调用前置 gate（外部钩子/进程内插件），安全研究视其为二元分类器；本文给出失效语义与能力边界 — 实测 200（提交 2026-12-10，实测）
+- [LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints](https://arxiv.org/abs/2612.16642) — 具身 RSI：以逻辑与物理约束为可部署框架，让机器人在真实交互中渐进精化操作技能 — 实测 200（提交 2026-12-10，实测）
+- [Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books](https://arxiv.org/abs/2612.16674) — 标准评测只看终局任务准确率，忽略自改进能力本身的附带退化；以 Error Books 控制附带回归（Improver gain 证据级） — 实测 200（提交 2026-12-10，实测）
+- [FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation](https://arxiv.org/abs/2612.16214) — RSI 让 LLM 代理跨 kernel/scheduler/并行拓扑自动优化服务引擎；以 Agent-GPU 解耦扩展 RSI — 实测 200（提交 2026-12-10，实测）
+- [SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse](https://arxiv.org/abs/2612.16000) — RSI 等新工作流导致服务引擎高频重启、初始化成本反复出现；细粒度资源复用加速重启（RSI 循环的系统层支撑） — 实测 200（提交 2026-12-10，实测）
+- [Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic](https://arxiv.org/abs/2612.10445) — AI infra 之 RSI 之问：AI 代理能否改进 AI 模型所运行的软件；自改进推理引擎系统，从人在环到全自动 — 实测 200（提交 2026-12-07，前窗口漏采补录、实测）
+- [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://arxiv.org/abs/2612.11567) — 模型已能优化自身运行的 kernel 与运行时、跨轮加速自身基础设施；当优化器与被优化对象同源时可验证性成为问题 — 实测 200（提交 2026-12-07，前窗口漏采补录、实测）
+- [Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization](https://arxiv.org/abs/2612.11856) — 自改进架构改自身 prompt/搜索策略/源码；无不可动摇的统计与结构性门控则改进不可信，提出任意时刻有效统计门 + 沙箱元优化 — 实测 200（提交 2026-12-07，前窗口漏采补录、实测）
+- [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](https://arxiv.org/abs/2612.12383) — 自演化代理复用历史执行教训：成功轨迹给可复用行为，失败经反向传播式归因转化为改进信号 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448) — 编码代理擅长软件工程，控制物理机器人仍缺通用具身 harness；现有 harness 依赖刚性任务规格 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193) — 自动化机器人使用 harness 的递归自我改进：编码代理依执行反馈修订 harness 指令与可执行工具、模型权重不动 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents](https://arxiv.org/abs/2612.12580) — 自演化代理不改权重、靠持续更新持久记忆自我提升，但错误编辑跨轮被信任并累积成记忆自污染 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [ASGM: Agent System Gödel Machine](https://arxiv.org/abs/2612.12732) — RSI 使代理提升自身能力，但现有多代理系统（MAS）的组织与协作方式仍主要人为设定 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [When Solver Progress Outruns Selection in Self-Evolving Agents](https://arxiv.org/abs/2612.12902) — 自演化代理通过重写求解器的 skill/prompt/记忆/工作流改进；在多候选可审计任务上选择器落后于求解器进步时产生失配 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Structural-Prior Erosion, and Guarded Code Adaptation](https://arxiv.org/abs/2612.13251) — 自改进代理越来越多地重写分配稀缺测试预算的评测策略本身，而非仅候选解；给出何时划算的条件分析 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [Reference-Free Skill-Based Self-Evolution for Professional Work](https://arxiv.org/abs/2612.13587) — 基于技能的自演化让代理从经验学习，但现有方法依赖外部验证器判定成败；提出无参考自演化 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [SELAS: Self-Evolving Legal Agent System](https://arxiv.org/abs/2612.12551) — 律师手写技能的legal agent 静态、维护成本高、难适配新查询；legal 域自演化代理系统 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [CoEvo-RSI: When Harnesses Evolve, Which Models Should Follow?](https://arxiv.org/abs/2610.25078) — harness 演化时该让哪些模型跟进（模型-协同演化选择问题）；与已收录 2612.06756 CoEvo-RSI 同谱系前作、按规范分列各计一次 — 实测 200（提交 2026-10-18，由本窗口微信命中的同源一手反查、abs 实测）
+- [CoEvo-Mem: Co-Evolving Retrieval Policy and Memory Bank for LLM Agents](https://arxiv.org/abs/2608.01739) — 检索策略与记忆库共同演化；待核验 51CTO 863270（AAAI 2027 报道）的一手论文，同源闭环 — 实测 200（提交 2026-08-03，实测）
+
+- [Decide on a Copy, Act on Behalf: What a Process Sandbox Can and Cannot Guarantee for Self-Evolving Agents](https://arxiv.org/abs/2612.20339) — 自演化代理沙箱边界：代理把成功脚本存为技能并带密钥调用托管服务，单个投毒输入可致数据外泄/恶意技能持久化；给出进程沙箱能保证与不能保证的清单 — 实测 200（提交 2026-12-13，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](https://arxiv.org/abs/2612.20556) — 微内核架构 + 形式化验证 AI agent harness — 实测 200（提交 2026-12-13，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [Onus: Guilty Until Proven Better -- Self-Improving Tool-Using Agents Without Verifiers](https://arxiv.org/abs/2612.21080) — 无可信打分器、不可改权重场景下的无验证器自我改进：只改 agent 包（提示/技能/工具授权/审批门/代码），「有罪推定」式改进准入 — 实测 200（提交 2026-12-13，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [Revise, Replan, Remember: An Agentic Harness for Self-Improving Long-Form Audiovisual Storytelling](https://arxiv.org/abs/2612.21802) — 长视频叙事自改进 agentic harness：镜头缺失依赖信息时决策修订当前镜头并判断是否调整后续故事计划 — 实测 200（提交 2026-12-14，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](https://arxiv.org/abs/2612.23954) — OpenFOAM 代理式 CFD 的双层级 harness 演化：降低复杂仿真工作流的领域专家门槛 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis](https://arxiv.org/abs/2612.24182) — 代理根因分析中代码执行 vs 分析工具两种 harness 配置的对照实证 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](https://arxiv.org/abs/2612.25069) — agent harness 结构化运行时优化：工具调用、持久状态修改与错误恢复等高后果决策的联合优化（干预位置决定可观测与可执行面） — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+
 
 ## 开源项目（框架与工具）
 
@@ -130,9 +180,26 @@
 - [Toyhom/EvoSprig](https://github.com/Toyhom/EvoSprig) — 自演化代理开源框架：可视化工作流、多代理协作、记忆与工具 — ⭐ 105 · `Python` · `NOASSERTION` · push 2026-12-07（API 实测 20:56:47）
 - [zhang677/AccelOpt](https://github.com/zhang677/AccelOpt) — AI 加速器 kernel 优化的自我改进代理（MLSys 2026） — ⭐ 83 · `Python` · `Apache-2.0` · push 2026-12-07（API 实测 21:00:47）
 - [Shadow-Azure/harness-evolution](https://github.com/Shadow-Azure/harness-evolution) — 自演化代理 harness：闭环评测、反思与受控自我改进（低星早期项目，按观察位收录） — ⭐ 2 · `Python` · license `null`（API 实测） · push 2026-12-07（API 实测 20:56:48）
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — Freehand harness 官方仓：把决策留给模型而非预设工作流（与论文 2612.02442 同源、按规范分列各计一次）；GitHub search 与 arXiv 交叉命中 — ⭐ 9588 · `Python` · `MIT` · push 2026-12-10（API 实测 21:29:58）
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — Freehand harness 官方仓：把决策留给模型而非预设工作流（与论文 2612.02442 同源、按规范分列各计一次） — ⭐ 9588 · `Python` · `MIT` · push 2026-12-10（API 实测 21:29:58）
 - [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) — Harness Vibe Research with Self-evolving AI Scientists：自演化 AI 科学家（研究流程自改进，AI R&D 方向） — ⭐ 5170 · `Python` · `Apache-2.0` · push 2026-12-10（API 实测；首次 core 调用瞬时 404、search 通道交叉确认存在后复测 200）
 - [ashlrai/phantom](https://github.com/ashlrai/phantom) — Chasing open-source RSI：完全自主软件工厂（低星早期项目，按观察位收录） — ⭐ 10 · `TypeScript` · `MIT` · push 2026-12-10（API 实测）
+
+- [future-agi/future-agi](https://github.com/future-agi/future-agi) — 开源端到端 LLM 代理评测/可观测/改进平台（自改进循环的外部验证与度量层）；曾按低星外围未收录，本窗口 ⭐ 2513 复测后收录 — ⭐ 2513 · `Python` · `Apache-2.0` · push 2026-12-13（core API 实测 2026-12-13T21:31+08）
+- [future-agi/omega](https://github.com/future-agi/omega) — 长时运行、自我改进自主代理的下一代开源框架 — ⭐ 87 · `TypeScript` · `Apache-2.0` · push 2026-12-13（core API 实测 2026-12-13T21:31+08）
+- [sanctuarycomputer/devteam](https://github.com/sanctuarycomputer/devteam) — 粗野主义、可塑、渐进自主且递归自我改进的开发工具链（工程侧 harness 载体） — ⭐ 8 · `JavaScript` · `AGPL-3.0` · push 2026-12-13（core API 实测 2026-12-13T21:31+08）
+
+- [LilMGenius/paperthin](https://github.com/LilMGenius/paperthin) — RSI「skillbook」：拆解 NVIDIA 最新 RSI 实证为可复用工程技能集 — ⭐ 1500 · `JavaScript` · `MIT` · push 2026-12-14（策展人实测 2026-12-16T21:23:08+08）
+- [rsi-gear/gear](https://github.com/rsi-gear/gear) — RSI 统一模块化框架：harness、模型与训练数据工具包 — ⭐ 733 · `Python` · `MIT` · push 2026-12-15（实测 21:23:04）
+- [Infini-AI-Lab/hermit](https://github.com/Infini-AI-Lab/hermit) — 通过 harness adapter 演化实现持续学习与递归自我改进的框架 — ⭐ 564 · `Python` · `Apache-2.0` · push 2026-12-16（实测 21:23:02）
+- [TianyuCodings/JevHarness](https://github.com/TianyuCodings/JevHarness) — LLM 撰写任务专用 Jev harness，可选全轨迹奖励反思 + GEPA 演化 — ⭐ 548 · `Python` · license `null`（API 实测） · push 2026-10-16（实测 21:23:54）
+- [YuhuaJiang2002/HarnessMM](https://github.com/YuhuaJiang2002/HarnessMM) — harness token 效率的递归自我改进 — ⭐ 331 · `Python` · `Apache-2.0` · push 2026-12-16（实测 21:23:00）
+- [DeepNeuron/open-recursion](https://github.com/DeepNeuron/open-recursion) — 递归自我改进、可验证智能演化与自主科研开源框架 — ⭐ 290 · `Python` · `Apache-2.0` · push 2026-12-15（实测 21:23:15）
+- [ARSI-LAB/ARSI](https://github.com/ARSI-LAB/ARSI) — 「Make everything RSI-able」：AI 代理与基础设施级 RSI 可插拔框架 — ⭐ 95 · `TypeScript` · `Apache-2.0` · push 2026-12-15（实测 21:23:13）
+- [Yanyin-Guo/EVoDSH](https://github.com/Yanyin-Guo/EVoDSH) — 把执行轨迹转化为可继承、已验证 agent 工作流的 RSI harness — ⭐ 76 · `Python` · `Apache-2.0` · push 2026-12-15（实测 21:23:11）
+- [GaryYang12345/GUI-HARVEST](https://github.com/GaryYang12345/GUI-HARVEST) — 证据驱动 harness 演化的 GUI 代理自我改进 — ⭐ 48 · `Python` · `Apache-2.0` · push 2026-09-29（创建 2026-09-29 后无近期活动，观察活跃度；实测 21:23:50）
+- [redai-studio/RedRSI-RL](https://github.com/redai-studio/RedRSI-RL) — 记忆驱动演化工作流 + 运行时协同的后训练基础设施 RSI（小红书开源；内容工厂报道吞吐最高 +3.18×、冷重启开销 -98.5%） — ⭐ 17 · `Python` · `Apache-2.0` · push 2026-12-11（实测 21:23:27）
+- [EigenformAI/habitat](https://github.com/EigenformAI/habitat) — 让代理控制自身激活并按结果自选经验微调（LoRA 适配器可跨会话加载）的本地环境；已见于基线源 lobehub/awesome-rsi README获外部策展佐证 — ⭐ 12 · `Python` · `Apache-2.0` · push 2026-12-14（实测 21:38:00）
+
 
 ## 基准与评测
 
@@ -148,6 +215,20 @@
 - [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) — 具身基准：超越孤立任务，评测连续人际交互、持久物理状态与跨天日常工作下的自改进机器人使用代理 — 实测 200（提交 2026-12-09，策展人实测 2026-12-10T21:29:58+08）
 - [On the science of autonomous research and discovery I](https://arxiv.org/abs/2612.15488) — 多代理自主科研系统（MARS）在代码优化任务上爬坡的绩效分解框架：持续学习等可测量组分 — 实测 200（提交 2026-12-09，策展人实测 2026-12-10T21:29:58+08）
 
+- [RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science](https://arxiv.org/abs/2612.10785) — 长周期科研需代理采数据、做实验、改方法；把 RSI 从改进任务扩展到改进科研流程的基准 — 实测 200（提交 2026-12-07，前窗口漏采补录、实测）
+- [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838) — LLM 代理已能自主跑数小时科研循环（改代码、跑实验、把结果并入下一轮修订）；以可执行研究构造 RSI 评测 — 实测 200（提交 2026-12-08，前窗口漏采补录、实测）
+- [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](https://arxiv.org/abs/2612.17333) — AI 系统正具备构建自身后继的能力，使 RSI 从理念变为可测量能力；让代理从零训练语言模型的评测台 — 实测 200（提交 2026-12-10，实测）
+
+- [CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering](https://arxiv.org/abs/2612.21750) — 开放域无标准答案 QA 的 RSI 验证：区分「真正修复错误」与「仅在上下文间重新分布错误」 — 实测 200（提交 2026-12-14，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?](https://arxiv.org/abs/2612.21771) — 世界变化时 RSI 代理是否朝正确方向演化的评测问题与基准：现有基准不评这一维度 — 实测 200（提交 2026-12-14，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](https://arxiv.org/abs/2612.22670) — 前沿代理审计 RSI 用 RL 环境正确性的评测：LLM 生成基准/环境速度快于人类验证已成瓶颈 — 实测 200（提交 2026-12-14，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [Evaluating Recursive Self-Improvement for Agent Token Efficiency](https://arxiv.org/abs/2612.22689) — RSI 能否在不掉质量前提下降低全任务 token 成本：五种代表方法适配 harness 修订的实测 — 实测 200（提交 2026-12-14，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [FalseLead: Auditing Research Records for Reliable AI Self-Improvement](https://arxiv.org/abs/2612.23467) — 自改进系统以既往实验记录决策下一步：审计研究记录防错误结论误导（记录增速超人力复核） — 实测 200（提交 2026-12-14，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](https://arxiv.org/abs/2612.23623) — RSI 大规模评测基础设施：数小时级构建-测量-修订长任务能力，现有基准各覆盖一角 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU](https://arxiv.org/abs/2612.24105) — RSI 基础设施的 LLM 核函数优化基准：GPU/PPU/NPU 异构加速器硬件反馈迭代 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122) — 具身代理 RSI 基准：反复练任务成功率上升可能只是窄轨迹记忆，给出区分口径 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+
+
 ## 相关合集
 
 - [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) — 自主代理项目与基础设施广目录，可作自改进系统的组件与基线 — ⭐ 31096 · 语言 `null`（API 实测） · `NOASSERTION` · push 2026-08-21
@@ -159,6 +240,15 @@
 - [wkqdzkd/Awesome-Reliable-Self-Evolving-Agents](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents) — 可靠自演化代理专题资源合集（配套 survey《Diving into Reliable Self-Evolving Agents》） — ⭐ 667 · `HTML` · `MIT` · push 2026-12-02（API 实测 20:57）
 - [XMUDeepLIT/Awesome-Self-Evolving-Agents](https://github.com/XMUDeepLIT/Awesome-Self-Evolving-Agents) — 自演化代理 survey 资源合集（与已收录综述 2507.21046 同团队谱系；合集与论文分列、各计一次） — ⭐ 500 · 语言 `null`（API 实测） · license `null`（API 实测） · push 2026-12-03（API 实测 20:57）
 - [EvoMap/awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution) — AI 代理演化、记忆系统、多代理架构与自我改进项目精选清单 — ⭐ 250 · `JavaScript` · `NOASSERTION` · push 2026-12-07（API 实测 20:56:44）
+
+- [zgcagi/Harness-RSI](https://github.com/zgcagi/Harness-RSI) — harness 自我演化双语阅读清单：更新目标、理论、评测与已报告证据四线 — ⭐ 460 · `TeX` · `CC-BY-4.0` · push 2026-11-13（实测 21:23:48）
+- [TaoJinkai/Awesome-RSI4Science](https://github.com/TaoJinkai/Awesome-RSI4Science) — AI for Science 的 RSI 论文、基准与阅读路线图 — ⭐ 340 · `TeX` · `CC0-1.0` · push 2026-12-16（实测 21:23:43）
+- [KaiWU5/Awesome-AI4AI](https://github.com/KaiWU5/Awesome-AI4AI) — 2996 篇 AI4AI 论文周更分类合集（Benchmarks/Harness Design/Model） — ⭐ 229 · `Python` · `MIT` · push 2026-12-15（实测 21:23:19）
+- [heshuting555/Awesome-Visual-Agent](https://github.com/heshuting555/Awesome-Visual-Agent) — 自演化时代视觉代理专题合集（Toward Recursive Self-Improvement） — ⭐ 88 · 语言 `null`（API 实测） · license `null`（API 实测） · push 2026-12-16（实测 21:23:22）
+- [Valen-Team/Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI) — RSI 论文、代码、基准与模型合集（从自身经验学习的 AI 系统） — ⭐ 43 · 语言 `null`（API 实测） · `CC0-1.0` · push 2026-12-16（实测 21:23:24）
+- [sukoji/awesome-self-evolving-agents](https://github.com/sukoji/awesome-self-evolving-agents) — 自演化 LLM 代理地图：18 主题 315+ 论文，含 RSI 与 harness 专题 — ⭐ 11 · `Python` · `CC0-1.0` · push 2026-12-14（实测 21:23:46）
+- [will-rice/llm-self-improvement-papers](https://github.com/will-rice/llm-self-improvement-papers) — LLM 自我改进论文清单：self-training/self-refinement/self-play/self-rewarding/self-evolving — ⭐ 7 · `Python` · `Apache-2.0` · push 2026-12-16（实测 21:23:35）
+
 
 ## 博客与讨论
 
@@ -176,26 +266,49 @@
 - [Harness 标准化后，工程师还需要做哪些工程设计和决策](https://juejin.cn/post/7716442167947149312) — harness 标准化之后的工程设计与决策清单（掘金，2026-12-09 内容工厂索引） — 实测 200/202880B 正文可读、标题核对（策展人实测 2026-12-10T21:29:58+08）
 - [火了半年的RSI，还撑不起一门生意](https://www.woshipm.com/ai/6507560.html) — RSI 赛道商业化冷观察：热度与实际营收落差（人人都是产品经理，2026-12-10 内容工厂索引） — 实测 200/99872B 正文可读、标题核对（策展人实测 2026-12-10T21:29:58+08）
 
+- [Anthropic 的工程师如何把想法做成 AI 智能体](https://juejin.cn/post/7717897013388525577) — Anthropic 工程师方法论：如何把想法落地为 AI 智能体（掘金，2026-12-13 内容工厂索引） — 实测 200/153988B 正文可读、标题核对（策展人实测 2026-12-13T21:35+08）
+- [DSH+LLM Wiki 个人知识库应用开发实战（三）——DeepSeek Harness 开发 LLM Wiki 应用插件（应用篇）](https://juejin.cn/post/7717213995717165098) — 以 DeepSeek Harness 开发 LLM Wiki 应用插件的实战教程（掘金，2026-12-11 内容工厂索引） — 实测 200/173171B 正文可读、标题核对（策展人实测 2026-12-13T21:35+08）
+
+- [adongwanai/follow-rsi](https://github.com/adongwanai/follow-rsi) — 人工审核的 RSI 进展追踪 + harness 演化证据库 — ⭐ 81 · `HTML` · `MIT` · push 2026-12-15（实测 21:23:16）
+- [CrepuscularIRIS/HarnessRSI-Daily](https://github.com/CrepuscularIRIS/HarnessRSI-Daily) — harness 级 RSI（自演化/自改进 LLM agent）论文日雷达 — ⭐ 5 · `HTML` · `MIT` · push 2026-12-15（实测 21:23:37）
+
+
 ## 待核验
 
 以下候选经一手核验轮仍不可核验（bot 墙正文不可读 / 持续限流），不计入收录条目，下一窗口复采：
 
-- [Recursive Self-Improvement](https://www.alignmentforum.org/w/recursive-self-improvement) — Alignment Forum 的 RSI 概览（起飞动力学、种子 AI、控制问题） — 五次直连实测全部 429（2026-11-28 02:20:59、02:26:27、20:12，2026-11-29 02:11，2026-12-04T21:09:08+08 复测；另试 r.jina.ai 镜像 40s 超时，通道无效如实记录；2026-12-06T02:06:02+08 同步轮第 6 次复测仍 429（响应体为 Vercel Security Checkpoint 挑战页）；2026-12-07T21:02:07+08 按登记原文第 8 次复测仍 429（25131B 挑战页），维持待核验；2026-12-10T21:16:08+08 复测仍 429（25220B 挑战页），维持待核验
-- [先把 Harness Agent 放一边，递归式 Agent Harness² 的效果好十倍](https://www.51cto.com/article/862165.html) — 51CTO 标题原文；curl 200 但 bot 墙正文不可读（2026-12-04T21:09:09+08 第三次复测仍 JS 壳；web_extract 后端为搜索专用、r.jina.ai 超时；2026-12-06T02:06:02+08 第 4 次复测 HTTP 200 但正文仍为 EO_Bot JS 壳（986B）），arXiv 标题检索无命中；2026-12-07T20:57:19+08 第 5 次复测仍 200/987B JS 壳，维持待核验；2026-12-10T21:16+08 复测仍 200 但为 TEOJsChallengeSdk/EO-Bot 挑战墙（payload 升至 24193B、正文仍不可读），维持待核验
-- [二十个AI Agents组队，四天狂跑350次实验，超越ClickBench最佳公开成绩](https://www.51cto.com/article/862270.html) — 51CTO 标题原文；curl 200 但 bot 墙正文不可读（2026-12-04T21:09:09+08 第三次复测；2026-12-06T02:06:02+08 第 4 次复测 HTTP 200 但正文仍为 EO_Bot JS 壳（987B）），arXiv 检索无命中；2026-12-07T20:57:19+08 第 5 次复测仍 200/987B JS 壳，维持待核验；2026-12-10T21:16+08 复测仍挑战墙（25769B），维持待核验
-- [递归自我改进（RSI）四层归约与 AI4AI-Bench 实验解读](https://mp.weixin.qq.com/s/0PEaWnxvixXwl9QN-NQGiw) — 微信公众号文章（内容工厂 zh 通道命中）：输出层/脚手架层/权重层/评测器层四层归约，称 AI4AI-Bench 显示瓶颈在「是否愿意把搜索对准学习规则」；curl -L 遇「环境异常」验证墙正文不可读；AI4AI-Bench 名称未见于本窗口 arXiv 检索结果，主题与 2612.06167（改进能力解耦评测）相近但同一性不可证实；2026-12-06T02:06:02+08 第 2 次复测 HTTP 200/18164B 但正文仍为「环境异常」验证墙；2026-12-07T21:02:08+08 第 3 次复测仍 200/18165B 验证墙，维持待核验；2026-12-10T21:16:08+08 复测仍 200/18164B 验证墙，维持待核验
-- [MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness](https://www.51cto.com/article/863108.html) — 51CTO 标题原文（内容工厂 zh-evolve 通道命中，2026-12-07 索引）；curl -L 200/988B 但正文为 EO_Bot JS 壳（与 862165/862270 同墙）；canonical 项目仓反查尝试（GitHub 匿名 search org:microsoft agent harness）触发匿名配额限制未能完成，下一窗口继续反查一手来源（实测 2026-12-07T20:57:17+08）；2026-12-10T21:16+08 复测仍挑战墙（25252B）；本窗口 GitHub 匿名 search 重试成功但仅命中非 microsoft org 的 hyperharness 系小仓（见新待核验 HyperHarness 条），未反查到 MSRA 归因一手仓，维持待核验
-- [北大校友翁荔回归OpenAI后罕见长谈：RSI炒过头了！新人还要手写Transformer](https://www.51cto.com/article/863118.html) — 51CTO 标题原文（媒体访谈转述，zh 通道命中）；curl -L 200/989B EO_Bot JS 壳；按既有口径纯媒体转述不直接收录，仅当 RSI 舆论信号记录（实测 2026-12-07T20:57:17+08）；2026-12-10T21:17+08 复测仍挑战墙（25979B）；本窗口内容工厂再命中同主题媒体转述（51CTO 863238「OpenAI 翁荔最新对谈：递归自我改进的真相」12-08 索引），维持舆论信号口径
-- [Safe RSI: 个人助理RSI太超前了](https://www.51cto.com/article/863046.html) — 51CTO 标题原文（zh-selfimprove 通道命中）；curl -L 200/987B EO_Bot JS 壳；疑似转述某个「Safe RSI」项目/论文，GitHub `"safe rsi"` 反查与 arXiv all:"Safe RSI" 检索均无一手命中（arXiv 0 条，GitHub 匿名 search 配额受限），待下一窗口（实测 2026-12-07T20:57:17+08）；2026-12-10T21:16:08+08 复测仍挑战墙（25558B）；本窗口内容工厂命中 mp.weixin/GWyIBsPlhORN6a1ECyfv7A 摘要明示 SafeRSI 组件（AgentDoG2 + ManipulationArena + 失败记录转防御更新，12-10 索引）——疑似同源但一手未证实；arXiv www 检索 "SafeRSI" 0 命中、GitHub search "AgentDoG" 触匿名配额 403 一次，维持待核验
-- [微信公众号文章（_WyKriEuLr9gbaP2DBiKKQ）](https://mp.weixin.qq.com/s/_WyKriEuLr9gbaP2DBiKKQ) — en-selfimproving/zh-evolve 通道命中（2026-12-07 索引），RSI/harness 相关；curl -L 200/18165B「环境异常」验证墙正文不可读（实测 2026-12-07T20:57:17+08）；2026-12-10 本窗口内容工厂 zh-evolve 通道再命中并带 AI 摘要（Orca 与 Tigerose 多 Agent 协同 harness 对比：任务契约、审计与交接流程），摘要不能替代一手正文；2026-12-10T21:16:08+08 复测仍 200/18165B 验证墙，维持待核验
-- [微信公众号文章（uOfIP0KPI6fIVKLccMbOjg）](https://mp.weixin.qq.com/s/uOfIP0KPI6fIVKLccMbOjg) — zh-aiscience/zh-evolve 通道命中（2026-12-04 索引）；curl -L 200/18165B「环境异常」验证墙（实测 2026-12-07T20:57:17+08）；2026-12-10T21:16:08+08 复测仍 200/18164B 验证墙，维持待核验
-- [微信公众号文章（AhIW1eeIezI_NZbJ3J5RUg）](https://mp.weixin.qq.com/s/AhIW1eeIezI_NZbJ3J5RUg) — zh-aiscience/zh-selfimprove 通道命中（2026-12-04 索引）；curl -L 200/18164B「环境异常」验证墙（实测 2026-12-07T20:57:17+08）；2026-12-10T21:16:08+08 复测仍 200/18164B 验证墙，维持待核验
-- [NuyoahUUU/MiniCode](https://github.com/NuyoahUUU/MiniCode) — Verifiable Self-Evolving Coding Agent Runtime & Meta-Harness Optimization Framework；GitHub core API 实测 200 活仓（2026-12-07T20:56:49+08，⭐ 0 · `Python` · license `null`）；创建即当日（2026-12-07）、零星标，存活与质量信息不足以策展收录，下一窗口复评；2026-12-10T21:17+08 复测仍 ⭐ 0 · push 2026-12-07 无变化（创建已 3 天零星标），再给一个窗口，无变化则降级为采样后未收录
-- [微软开源 HyperHarness：Personal Agent 可定制化 Harness 架构设计（51CTO 双篇）](https://www.51cto.com/article/863263.html) — 51CTO 两篇同主题（863263 12-08 索引、863435 12-09 索引「个性化 Agent 从记忆存储升级到策略编译驱动控制流」）均 EO-Bot 挑战墙正文不可读；GitHub 匿名 search "HyperHarness" 仅命中 TamSiuhin/hyperharness-code（⭐ 17 · `Python` · license `null` · push 2026-11-21，非 microsoft org，core API 实测 200）与 TamSiuhin/hyperharness 官网仓（push 2026-11-28）；「微软开源」归因一手不可证实（实测 2026-12-10T21:29:58+08）
-- [AAAI 2027 | 智能体记得越多，就越会用吗？CoEvo-Mem 让检索策略与记忆库共同演化](https://www.51cto.com/article/863270.html) — 51CTO 标题原文（内容工厂 zh 通道命中，12-08 索引）；EO-Bot 挑战墙；arXiv 标题反查本窗口未执行（quota 优先留给 rss 命中项），下一窗口反查一手论文
-- [大模型越强，Harness越该做减法？微软发现强弱模型效果出现反转](https://www.51cto.com/article/863489.html) — 51CTO 标题原文（zh 通道命中，12-10 索引）；EO-Bot 挑战墙；主题与已收录 2612.02442 Freehand 论文高度相近（预设工作流助弱模型、限强模型），若为同一研究应并条、待正文可读后判同一性
-- [小红书自研 Agent Harness 支撑复杂 C 端业务生产落地](https://www.51cto.com/article/863467.html) — 51CTO 标题原文（zh 通道命中，12-10 索引）；EO-Bot 挑战墙；工业界 harness 工程实践报道，一手技术来源待定
-- [微信公众号文章（6YNGIxHfagwE0XX2C_dntg：浙大 TS-RSI）](https://mp.weixin.qq.com/s/6YNGIxHfagwE0XX2C_dntg) — 内容工厂 en-evolving 通道命中（2026-12-09 索引）；CF 摘要：浙大团队提出 TS-RSI 框架，为每个 RSI 循环配备手写对手，PEMS 交通数据集预测误差显著下降甚至低于手写程序（RSI 用于时间序列预测，与本部 TSAW 交叉）；curl -L 200/18164B「环境异常」验证墙；rss 5 类与 arXiv 检索均未命中 "TS-RSI"（实测 2026-12-10T21:29:58+08）
-- [微信公众号文章（skvO80Lyhppj5KZ2HcKk6g：CARE-31B 工业级有界 RSI）](https://mp.weixin.qq.com/s/skvO80Lyhppj5KZ2HcKk6g) — 内容工厂通道命中（2026-12-09 索引）；CF 摘要：生产轨迹冷启动→线上失败质检→错误归因→反事实修复→On-Policy 自蒸馏→评估上线五轮迭代，CARE-31B Bad Case 率 6.42%→1.97%、优于 GPT-5.4 的 4.60%；「环境异常」验证墙正文不可读
-- [微信公众号文章（GWyIBsPlhORN6a1ECyfv7A：AgentDoG2 + ManipulationArena + SafeRSI）](https://mp.weixin.qq.com/s/GWyIBsPlhORN6a1ECyfv7A) — 内容工厂通道命中（2026-12-10 索引）；CF 摘要：AgentDoG2 框架用 ManipulationArena 复现长任务隐蔽目标操纵、三款轻量守卫模型提前识别风险、SafeRSI 把失败记录转化为防御更新；「环境异常」验证墙；arXiv www "SafeRSI" 0 命中、GitHub "AgentDoG" search 触匿名配额 403；疑与旧待核验 863046「Safe RSI」同源（实测 2026-12-10T21:29:58+08）
-- [微信公众号文章（_HXvEUAzS0JE2vbdyTYL5g：提案者模型修改运行框架）](https://mp.weixin.qq.com/s/_HXvEUAzS0JE2vbdyTYL5g) — 内容工厂 en-selfimproving 通道唯一命中（2026-12-08 索引）；CF 摘要：训练专门提案者模型在执行反馈中学习修改运行框架、跨任务泛化，21 个未见家族单步修改平均分 0.32→0.62、多轮中 4B 平均表现反超 35B 教师；「环境异常」验证墙；主题与已收录 C-Vis 2612.15338（Proposer-Solver）及 Harness RSI 2612.15230 谱系相近但同一性不可证实（实测 2026-12-10T21:29:58+08）
+- [Recursive Self-Improvement](https://www.alignmentforum.org/w/recursive-self-improvement) — Alignment Forum 的 RSI 概览（起飞动力学、种子 AI、控制问题） — 五次直连实测全部 429（2026-11-28 02:20:59、02:26:27、20:12，2026-11-29 02:11，2026-12-04T21:09:08+08 复测；另试 r.jina.ai 镜像 40s 超时，通道无效如实记录；2026-12-06T02:06:02+08 同步轮第 6 次复测仍 429（响应体为 Vercel Security Checkpoint 挑战页）；2026-12-07T21:02:07+08 按登记原文第 8 次复测仍 429（25131B 挑战页），维持待核验；2026-12-10T21:16:08+08 复测仍 429（25220B 挑战页），维持待核验；2026-12-13 21:31–21:50+08 复测第 10 次仍 429（25215B Vercel Security Checkpoint 挑战页），维持待核验
+- [先把 Harness Agent 放一边，递归式 Agent Harness² 的效果好十倍](https://www.51cto.com/article/862165.html) — 51CTO 标题原文；curl 200 但 bot 墙正文不可读（2026-12-04T21:09:09+08 第三次复测仍 JS 壳；web_extract 后端为搜索专用、r.jina.ai 超时；2026-12-06T02:06:02+08 第 4 次复测 HTTP 200 但正文仍为 EO_Bot JS 壳（986B）），arXiv 标题检索无命中；2026-12-07T20:57:19+08 第 5 次复测仍 200/987B JS 壳，维持待核验；2026-12-10T21:16+08 复测仍 200 但为 TEOJsChallengeSdk/EO-Bot 挑战墙（payload 升至 24193B、正文仍不可读），维持待核验；2026-12-13 21:31–21:50+08 复测仍 200/25558B JS 空壳（去标签正文 <5B），维持待核验
+- [二十个AI Agents组队，四天狂跑350次实验，超越ClickBench最佳公开成绩](https://www.51cto.com/article/862270.html) — 51CTO 标题原文；curl 200 但 bot 墙正文不可读（2026-12-04T21:09:09+08 第三次复测；2026-12-06T02:06:02+08 第 4 次复测 HTTP 200 但正文仍为 EO_Bot JS 壳（987B）），arXiv 检索无命中；2026-12-07T20:57:19+08 第 5 次复测仍 200/987B JS 壳，维持待核验；2026-12-10T21:16+08 复测仍挑战墙（25769B），维持待核验；2026-12-13 21:31–21:50+08 复测仍 200/25558B JS 空壳，维持待核验
+- [递归自我改进（RSI）四层归约与 AI4AI-Bench 实验解读](https://mp.weixin.qq.com/s/0PEaWnxvixXwl9QN-NQGiw) — 微信公众号文章（内容工厂 zh 通道命中）：输出层/脚手架层/权重层/评测器层四层归约，称 AI4AI-Bench 显示瓶颈在「是否愿意把搜索对准学习规则」；curl -L 遇「环境异常」验证墙正文不可读；AI4AI-Bench 名称未见于本窗口 arXiv 检索结果，主题与 2612.06167（改进能力解耦评测）相近但同一性不可证实；2026-12-06T02:06:02+08 第 2 次复测 HTTP 200/18164B 但正文仍为「环境异常」验证墙；2026-12-07T21:02:08+08 第 3 次复测仍 200/18165B 验证墙，维持待核验；2026-12-10T21:16:08+08 复测仍 200/18164B 验证墙，维持待核验；2026-12-13T21:35+08 复测仍 200/18164B 验证墙，维持待核验
+- [MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness](https://www.51cto.com/article/863108.html) — 51CTO 标题原文（内容工厂 zh-evolve 通道命中，2026-12-07 索引）；curl -L 200/988B 但正文为 EO_Bot JS 壳（与 862165/862270 同墙）；canonical 项目仓反查尝试（GitHub 匿名 search org:microsoft agent harness）触发匿名配额限制未能完成，下一窗口继续反查一手来源（实测 2026-12-07T20:57:17+08）；2026-12-10T21:16+08 复测仍挑战墙（25252B）；本窗口 GitHub 匿名 search 重试成功但仅命中非 microsoft org 的 hyperharness 系小仓（见新待核验 HyperHarness 条），未反查到 MSRA 归因一手仓，维持待核验；2026-12-13 21:31–21:50+08 复测仍 200/25769B JS 空壳，维持待核验
+- [北大校友翁荔回归OpenAI后罕见长谈：RSI炒过头了！新人还要手写Transformer](https://www.51cto.com/article/863118.html) — 51CTO 标题原文（媒体访谈转述，zh 通道命中）；curl -L 200/989B EO_Bot JS 壳；按既有口径纯媒体转述不直接收录，仅当 RSI 舆论信号记录（实测 2026-12-07T20:57:17+08）；2026-12-10T21:17+08 复测仍挑战墙（25979B）；本窗口内容工厂再命中同主题媒体转述（51CTO 863238「OpenAI 翁荔最新对谈：递归自我改进的真相」12-08 索引），维持舆论信号口径；2026-12-13 21:31–21:50+08 复测仍 200/25252B TEOJsChallengeSdk 挑战墙，维持待核验
+- [Safe RSI: 个人助理RSI太超前了](https://www.51cto.com/article/863046.html) — 51CTO 标题原文（zh-selfimprove 通道命中）；curl -L 200/987B EO_Bot JS 壳；疑似转述某个「Safe RSI」项目/论文，GitHub `"safe rsi"` 反查与 arXiv all:"Safe RSI" 检索均无一手命中（arXiv 0 条，GitHub 匿名 search 配额受限），待下一窗口（实测 2026-12-07T20:57:17+08）；2026-12-10T21:16:08+08 复测仍挑战墙（25558B）；本窗口内容工厂命中 mp.weixin/GWyIBsPlhORN6a1ECyfv7A 摘要明示 SafeRSI 组件（AgentDoG2 + ManipulationArena + 失败记录转防御更新，12-10 索引）——疑似同源但一手未证实；arXiv www 检索 "SafeRSI" 0 命中、GitHub search "AgentDoG" 触匿名配额 403 一次，维持待核验；2026-12-13 21:31–21:50+08 复测仍 200/25095B TEOJsChallengeSdk 挑战墙；arXiv all:"SafeRSI" 复测 0 命中，维持待核验
+- [微信公众号文章（_WyKriEuLr9gbaP2DBiKKQ）](https://mp.weixin.qq.com/s/_WyKriEuLr9gbaP2DBiKKQ) — en-selfimproving/zh-evolve 通道命中（2026-12-07 索引），RSI/harness 相关；curl -L 200/18165B「环境异常」验证墙正文不可读（实测 2026-12-07T20:57:17+08）；2026-12-10 本窗口内容工厂 zh-evolve 通道再命中并带 AI 摘要（Orca 与 Tigerose 多 Agent 协同 harness 对比：任务契约、审计与交接流程），摘要不能替代一手正文；2026-12-10T21:16:08+08 复测仍 200/18165B 验证墙，维持待核验；2026-12-13T21:35+08 复测仍 200/18164B 验证墙，维持待核验
+- [微信公众号文章（uOfIP0KPI6fIVKLccMbOjg）](https://mp.weixin.qq.com/s/uOfIP0KPI6fIVKLccMbOjg) — zh-aiscience/zh-evolve 通道命中（2026-12-04 索引）；curl -L 200/18165B「环境异常」验证墙（实测 2026-12-07T20:57:17+08）；2026-12-10T21:16:08+08 复测仍 200/18164B 验证墙，维持待核验；2026-12-13T21:35+08 复测仍 200/18165B 验证墙，维持待核验
+- [微信公众号文章（AhIW1eeIezI_NZbJ3J5RUg）](https://mp.weixin.qq.com/s/AhIW1eeIezI_NZbJ3J5RUg) — zh-aiscience/zh-selfimprove 通道命中（2026-12-04 索引）；curl -L 200/18164B「环境异常」验证墙（实测 2026-12-07T20:57:17+08）；2026-12-10T21:16:08+08 复测仍 200/18164B 验证墙，维持待核验；2026-12-13T21:35+08 复测仍 2026-12-13 复测仍 200/18165B 验证墙，维持待核验
+- [微软开源 HyperHarness：Personal Agent 可定制化 Harness 架构设计（51CTO 双篇）](https://www.51cto.com/article/863263.html) — 51CTO 两篇同主题（863263 12-08 索引、863435 12-09 索引「个性化 Agent 从记忆存储升级到策略编译驱动控制流」）均 EO-Bot 挑战墙正文不可读；GitHub 匿名 search "HyperHarness" 仅命中 TamSiuhin/hyperharness-code（⭐ 17 · `Python` · license `null` · push 2026-11-21，非 microsoft org，core API 实测 200）与 TamSiuhin/hyperharness 官网仓（push 2026-11-28）；「微软开源」归因一手不可证实（实测 2026-12-10T21:29:58+08）；2026-12-13T21:35+08 复测仍 200/24193B JS 空壳（去标签正文 <5B），维持待核验
+- [大模型越强，Harness越该做减法？微软发现强弱模型效果出现反转](https://www.51cto.com/article/863489.html) — 51CTO 标题原文（zh 通道命中，12-10 索引）；EO-Bot 挑战墙；主题与已收录 2612.02442 Freehand 论文高度相近（预设工作流助弱模型、限强模型），若为同一研究应并条、待正文可读后判同一性；2026-12-13T21:35+08 复测仍 200/24550B JS 空壳，维持待核验
+- [小红书自研 Agent Harness 支撑复杂 C 端业务生产落地](https://www.51cto.com/article/863467.html) — 51CTO 标题原文（zh 通道命中，12-10 索引）；EO-Bot 挑战墙；工业界 harness 工程实践报道，一手技术来源待定；2026-12-13T21:35+08 复测仍 200/25558B JS 空壳，维持待核验
+- [微信公众号文章（skvO80Lyhppj5KZ2HcKk6g：CARE-31B 工业级有界 RSI）](https://mp.weixin.qq.com/s/skvO80Lyhppj5KZ2HcKk6g) — 内容工厂通道命中（2026-12-09 索引）；CF 摘要：生产轨迹冷启动→线上失败质检→错误归因→反事实修复→On-Policy 自蒸馏→评估上线五轮迭代，CARE-31B Bad Case 率 6.42%→1.97%、优于 GPT-5.4 的 4.60%；「环境异常」验证墙正文不可读；2026-12-13T21:35+08 复测仍 200/18165B 验证墙，维持待核验
+- [微信公众号文章（GWyIBsPlhORN6a1ECyfv7A：AgentDoG2 + ManipulationArena + SafeRSI）](https://mp.weixin.qq.com/s/GWyIBsPlhORN6a1ECyfv7A) — 内容工厂通道命中（2026-12-10 索引）；CF 摘要：AgentDoG2 框架用 ManipulationArena 复现长任务隐蔽目标操纵、三款轻量守卫模型提前识别风险、SafeRSI 把失败记录转化为防御更新；「环境异常」验证墙；arXiv www "SafeRSI" 0 命中、GitHub "AgentDoG" search 触匿名配额 403；疑与旧待核验 863046「Safe RSI」同源（实测 2026-12-10T21:29:58+08）；2026-12-13T21:35+08 复测仍 200/18164B 验证墙；arXiv all:"SafeRSI" 复测仍 0 命中，维持待核验
+- [微信公众号文章（_HXvEUAzS0JE2vbdyTYL5g：提案者模型修改运行框架）](https://mp.weixin.qq.com/s/_HXvEUAzS0JE2vbdyTYL5g) — 内容工厂 en-selfimproving 通道唯一命中（2026-12-08 索引）；CF 摘要：训练专门提案者模型在执行反馈中学习修改运行框架、跨任务泛化，21 个未见家族单步修改平均分 0.32→0.62、多轮中 4B 平均表现反超 35B 教师；「环境异常」验证墙；主题与已收录 C-Vis 2612.15338（Proposer-Solver）及 Harness RSI 2612.15230 谱系相近但同一性不可证实（实测 2026-12-10T21:29:58+08）；2026-12-13T21:35+08 复测仍 200/18165B 验证墙，维持待核验
+
+- [微信公众号文章（n19Wx9Ks33A6Rtr7-LUBoA：AutoRL 多智能体在线热修 RL 训练）](https://mp.weixin.qq.com/s/n19Wx9Ks33A6Rtr7-LUBoA) — 内容工厂 zh-selfimprove 通道命中（2026-12-11 索引）；CF 摘要：AutoRL 围绕运行中的 RL 训练展开的多智能体系统，盯损失/奖励/评测/吞吐，异常或平台期后多角色讨论，经在线热更新或 checkpoint 冷恢复落地修改；curl 200/18164B「环境异常」验证墙正文不可读（实测 2026-12-13T21:35+08）
+- [微信公众号文章（Xr9XOivxSeLlcl_PMh_F7g：RSI 六角色形式状态机体系）](https://mp.weixin.qq.com/s/Xr9XOivxSeLlcl_PMh_F7g) — en-rsi 通道命中（2026-12-11 索引）；CF 摘要：LLM 系统演进与自迭代实践第 88 篇特写，固定基础模型参数下靠外围工程系统自我提升/验证/改进，强调主干与评测集之间的「生成-验证不对称」，提出基于形式状态机的六个职责角色体系；「环境异常」验证墙（实测）
+- [微信公众号文章（xZccBiC-I2klM6T6Coh6mQ：Pattern 元递归策略三维验证）](https://mp.weixin.qq.com/s/xZccBiC-I2klM6T6Coh6mQ) — en-rsi 通道命中（2026-12-11 索引）；CF 摘要：把 RSI 中被递归/选择/迁移的对象从压缩、组合、干预三维度验证，提出面向多模式多载体的元递归策略 Pattern，以 DreamCoder 与 FormalGen 讨论抽象库在显式程序库与隐式搜索先验间的动态演化；「环境异常」验证墙（实测）
+- [微信公众号文章（u3LjMMmGZr_FhxVwZ-AbPQ：Social Harness 物理社交机器人持续改进）](https://mp.weixin.qq.com/s/u3LjMMmGZr_FhxVwZ-AbPQ) — zh-harness 通道命中（2026-12-13 索引）；CF 摘要：在物理机器人上回放录像并评判，经反事实练习与迭代修改模型周围的栈（Social Harness）提升社交智能，参与者多项社交维度评分逐步提高；「环境异常」验证墙（实测）
+- [微信公众号文章（Qy-kZE41DubJuMQ4sJe7rg：Qwen4-35B 面向 harness 的定向 RL 后训练）](https://mp.weixin.qq.com/s/Qy-kZE41DubJuMQ4sJe7rg) — zh-harness 通道命中（2026-12-10 索引）；CF 摘要：LoRA 后训练优化 Qwen4-35B 在 Pi 智能体中的执行效率，称执行时间缩短约 49%、token 用量降 1.8 倍，三段式流水线（冷启动、在线采样、GRPO 更新）+ 组内奖励等机制，主张不增大模型、只对 harness 做定向强化学习；「环境异常」验证墙（实测）
+- [51CTO Harness/Graph/Loop 工程三篇（863692、863623、863656）](https://www.51cto.com/article/863692.html) — 内容工厂 en-harness/zh-harness 通道命中（12-11 索引）：「一文搞懂Harness工程：AgentLoop、Context、Memory、Tools与SubAgent」863692、「AI X Engineering ：Graph 工程」863623、「AI X Engineering ：Loop/循环工程」863656；三篇 curl 200 但正文为 JS 空壳（body 去标签后 <5B、无 title）不可读（实测 2026-12-13 21:31–21:50+08）
+- [谷歌早摸到AI造AI门路，却在最后一步刹车！加速派哈萨比斯怕什么](https://www.51cto.com/article/863524.html) — 51CTO 标题原文（zh-selfimprove 通道命中，12-10 索引）；curl 200 但 JS 空壳正文不可读；RSI 舆论/路线争论信号，纯媒体转述口径不直接收录（实测）
+- [谷歌DeepMind智能体集群论文刷屏！「今年最酷的论文之一」](https://www.36kr.com/p/4108533498234369) — 36kr 标题原文（zh-selfimprove 通道命中，12-12 索引）；curl 200 但返回「火山引擎安全检测」JS 挑战页正文不可读；未能从标题反查一手 arXiv 条目，下一窗口继续（实测）
+- [升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验](https://www.36kr.com/p/4109996474893827) — 36kr 标题原文（zh-ai4science 通道命中，12-13 索引）；火山引擎安全检测页正文不可读；AI R&D 自主科研信号，一手来源待反查（实测）
+- [AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活](https://www.36kr.com/p/4110163670681093) — 36kr 标题原文（zh-ai4science 通道命中，12-13 索引）；火山引擎安全检测页正文不可读；AI 自制科研工具（AI R&D 工具链自改进）信号（实测）
+- [Anthropic内部机密模型Model 7曝光：自我进化到临界点，超级智能或仅剩两年](https://wallstreetcn.com/articles/3787956) — 华尔街见闻标题原文（en-rsi 通道命中，12-12 索引；同题 36kr 4107446956181252、51CTO 863653、woshipm 6508687 多源命中）；curl 200/4332B 返回空壳（仅站点名）正文不可读；「自我进化/Model 7」属官方未公开模型的媒体推测，无一手来源（实测）
+- [Nielshen/loopfactory-agents](https://github.com/Nielshen/loopfactory-agents) — Test-driven, self-improving harness for coding agents（Claude Code 插件 + CLI）；GitHub core API 实测 200 活仓（⭐ 0 · license `Apache-2.0` · push 2026-12-13，实测 2026-12-13T21:31+08）；窗口内新仓、零星标，存活与质量信息不足以策展收录，下一窗口复评（实测 2026-12-13 21:31–21:50+08）
+- [shiweijiezero/fore-rsi](https://github.com/shiweijiezero/fore-rsi) — Recursive self-improvement (RSI) framework for coding agent teams across tasks；GitHub core API 实测 200（⭐ 1 · `Rust` · `Apache-2.0` · 创建 2026-11-11 · push 2026-12-13，实测 2026-12-13T21:50+08）；零星早期项目，按观察位登记（实测 2026-12-13 21:31–21:50+08）
+
+- [TsinghuaJunYin/Awesome-Recursive-Self-Improvement](https://github.com/TsinghuaJunYin/Awesome-Recursive-Self-Improvement) — 新 RSI 合集（GitHub description 为空）；GitHub core API 实测 200（⭐ 16 · license `MIT` · 创建 2026-12-14 · push 2026-12-16，实测 21:23:29）；窗口内新仓、无描述，存活与质量信息不足以策展收录，下一窗口复评
+- [TsinghuaJunYin/Awesome-Recursive-Self-Improvement-zh](https://github.com/TsinghuaJunYin/Awesome-Recursive-Self-Improvement-zh) — 上一条目中文版；GitHub core API 实测 200（⭐ 10 · `HTML` · `MIT` · 创建 2026-12-14 · push 2026-12-14，实测 21:23:32）；同上观察位，下一窗口复评
+- [GaryTang32/RSI](https://github.com/GaryTang32/RSI) — Recursive Self-Improvement Agent Harness；GitHub core API 实测 200（⭐ 6 · `Python` · `MIT` · 创建 2026-09-24 · push 2026-12-16，实测 21:23:55）；零星早期项目，按观察位登记
+- [couturierc/inference-harness-radar](https://github.com/couturierc/inference-harness-radar) — 交互式文献雷达：推理优化 / RSI / 自演化代理；GitHub core API 实测 200（⭐ 0 · `JavaScript` · license `null`（API 实测） · 创建 2026-12-15 · push 2026-12-15，实测 21:23:40）；窗口内新仓、零星标，下一窗口复评
