@@ -3068,5 +3068,326 @@
       "https://www.51cto.com/article/863270.html",
       "https://mp.weixin.qq.com/s/6YNGIxHfagwE0XX2C_dntg"
     ]
-  }
+  },
+  "batch8_window_20261219": {
+    "window": "2026-12-16 -> 2026-12-19",
+    "scan_slot": "2026-12-19 20:45 CST 周期双源调研槽（rsiaw-b8-cf/arxiv/verify-20261219.sh 三脚本，catalog 合并 mtime 21:00）",
+    "closeout_slot": "2026-12-20 14:00 CST 推进槽（机械收口：catalog 统计段 + 本 audit 节 + README v7/4 locales 同步 + 仓推送 + hub/Plane 写回）",
+    "raw_snapshot": "reports/rsia-b8-raw-20261219/",
+    "dual_source": {
+      "content_factory": "技能脚本 search_and_dedupe.sh（绝对路径调用，Jina 去重开启，DATE_FROM=2026-12-16 DATE_TO=2026-12-19）8 查询（zh-selfimprove/en-selfimproving/en-evolving/en-harness/zh-harness/zh-ai4science/en-rsi/zh-selfevolve，cf-*.json 8 件全部 rc=0）；窗口信号以媒体转述为主，按既定规范零条目入集",
+      "web_academic": "arXiv export API 4 查询（submittedDate 倒序 max_results=40，arxiv-q1..q4.xml；窗口内候选 31 行 arxiv-window-list.txt）；arXiv abs 直链 13/13 全部 200（raw arxiv-abs mtime 20:53:34–20:54:06，citation_title 全部提取成功）；SearXNG 4 查询（science 类目命中 leezythu/Awesome-Harness-Self-Improvement 后经 core API 核验收录）；GitHub core API 13 仓全部 200（20:54:11–20:54:37）+ rate_limit 前置探测 + lobehub/awesome-rsi commits since=2026-12-16（15 commits，含对我方 PR）+ 匿名 search 5 查询（gh-search1..5）；delegate_task 0（策展人亲执行）"
+    },
+    "new_included": [
+      {
+        "title": "GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation",
+        "url": "https://arxiv.org/abs/2612.26856",
+        "section": "模型级核心方法",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+        "url": "https://arxiv.org/abs/2612.28290",
+        "section": "模型级核心方法",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+        "url": "https://arxiv.org/abs/2612.29132",
+        "section": "模型级核心方法",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+        "url": "https://arxiv.org/abs/2612.25663",
+        "section": "Harness级核心论文",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+        "url": "https://arxiv.org/abs/2612.25716",
+        "section": "Harness级核心论文",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+        "url": "https://arxiv.org/abs/2612.26143",
+        "section": "Harness级核心论文",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+        "url": "https://arxiv.org/abs/2612.26709",
+        "section": "Harness级核心论文",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
+        "url": "https://arxiv.org/abs/2612.28833",
+        "section": "Harness级核心论文",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+        "url": "https://arxiv.org/abs/2612.28888",
+        "section": "Harness级核心论文",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement",
+        "url": "https://arxiv.org/abs/2612.27311",
+        "section": "Harness级核心论文",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "Self-Induced Livelock in LLM Agent Harnesses",
+        "url": "https://arxiv.org/abs/2612.29384",
+        "section": "Harness级核心论文",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "ZHangZHengEric/Sage",
+        "url": "https://github.com/ZHangZHengEric/Sage",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:11",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "dsifry/metaswarm",
+        "url": "https://github.com/dsifry/metaswarm",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:14",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "PraxWorks/prax-agent",
+        "url": "https://github.com/PraxWorks/prax-agent",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:15",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "lisresearchgroup/math-rsi",
+        "url": "https://github.com/lisresearchgroup/math-rsi",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:18",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "cirrus-agents/cirrus-search",
+        "url": "https://github.com/cirrus-agents/cirrus-search",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:20",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "KuOnoda/AutoRef",
+        "url": "https://github.com/KuOnoda/AutoRef",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:29",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "openJiuwen-ai/co-rsi",
+        "url": "https://github.com/openJiuwen-ai/co-rsi",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:22",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "liubendou/harness-distill",
+        "url": "https://github.com/liubendou/harness-distill",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:24",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "l4rp7/ns-rsi",
+        "url": "https://github.com/l4rp7/ns-rsi",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:27",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+        "url": "https://arxiv.org/abs/2612.18769",
+        "section": "基准与评测",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+        "url": "https://arxiv.org/abs/2612.27214",
+        "section": "基准与评测",
+        "subcategory": null,
+        "verified_at": "2026-12-19T20:53–20:54+08",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "leezythu/Awesome-Harness-Self-Improvement",
+        "url": "https://github.com/leezythu/Awesome-Harness-Self-Improvement",
+        "section": "相关合集",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:37",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "tmusser/gitapagos",
+        "url": "https://github.com/tmusser/gitapagos",
+        "section": "待核验",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:31",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "vicfei/rsi-harness",
+        "url": "https://github.com/vicfei/rsi-harness",
+        "section": "待核验",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:33",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "orangejustin/awesome-rsi-receipts",
+        "url": "https://github.com/orangejustin/awesome-rsi-receipts",
+        "section": "待核验",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:35",
+        "locale_line_parity": "root+en+es+fr+hi"
+      }
+    ],
+    "new_pending_observation": [
+      {
+        "title": "tmusser/gitapagos",
+        "url": "https://github.com/tmusser/gitapagos",
+        "section": "待核验",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:31",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "vicfei/rsi-harness",
+        "url": "https://github.com/vicfei/rsi-harness",
+        "section": "待核验",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:33",
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "orangejustin/awesome-rsi-receipts",
+        "url": "https://github.com/orangejustin/awesome-rsi-receipts",
+        "section": "待核验",
+        "subcategory": null,
+        "verified_at": "2026-12-19 20:54:35",
+        "locale_line_parity": "root+en+es+fr+hi"
+      }
+    ],
+    "duplicates_not_recounted": {
+      "github_channel": [
+        "ARSI-LAB/ARSI",
+        "Asymptote-Labs/agent-beacon",
+        "CrepuscularIRIS/HarnessRSI-Daily",
+        "EverMind-AI/Raven",
+        "GaryTang32/RSI",
+        "Human-Agent-Society/reef",
+        "MemTensor/MemOS",
+        "PrimeIntellect-ai/prime-agent",
+        "Prism-Shadow/penguin-harness",
+        "Undertone0809/rudder",
+        "fainir/most-capable-agent-system-prompt",
+        "future-agi/omega",
+        "kirodotdev/KiroCrew",
+        "letta-ai/letta-code",
+        "miuuyy/Octopus-SI-OS",
+        "oceanbase/powercontext",
+        "opencrabs/opencrabs",
+        "sanctuarycomputer/devteam",
+        "zhayujie/CowAgent"
+      ],
+      "note": "机制口径：gh-search*.json items full_name 与批次8 前 catalog URL 集合求交，得 19 仓（开源项目节 17、博客与讨论 1、待核验观察位 1，清单逐项标注见 duplicates_section_note）；catalog header 所述「DUP 复现不重复计 12 仓」为 12-19 扫描槽手工口径，差异未能唯一还原（可能未计 gh-search3–5 后增命中或观察位命中），以本机制清单为准、不静默抹平。",
+      "duplicates_section_note": {
+        "开源项目（框架与工具）": [
+          "ARSI-LAB/ARSI",
+          "Asymptote-Labs/agent-beacon",
+          "EverMind-AI/Raven",
+          "Human-Agent-Society/reef",
+          "MemTensor/MemOS",
+          "PrimeIntellect-ai/prime-agent",
+          "Prism-Shadow/penguin-harness",
+          "Undertone0809/rudder",
+          "fainir/most-capable-agent-system-prompt",
+          "future-agi/omega",
+          "kirodotdev/KiroCrew",
+          "letta-ai/letta-code",
+          "miuuyy/Octopus-SI-OS",
+          "oceanbase/powercontext",
+          "opencrabs/opencrabs",
+          "sanctuarycomputer/devteam",
+          "zhayujie/CowAgent"
+        ],
+        "博客与讨论": [
+          "CrepuscularIRIS/HarnessRSI-Daily"
+        ],
+        "待核验": [
+          "GaryTang32/RSI"
+        ]
+      }
+    },
+    "legacy_pending_retest": "旧待核验 33 条本槽全量复采（pending-recheck-results.txt，20:55–20:59）：26 条 HTTP 200（微芯/36kr/华尔街见闻等媒体正文仍无法反查一手论文，维持待核验；51CTO 响应体 24.3–26.3KB 与既往 JS 挑战墙尺寸区间一致，判定 bot 墙维持）；alignmentforum 第 11 次复测仍 429（25224B Vercel 挑战页）；GitHub 观察仓 6 条直连超时后改 core API 复测全部 200（loopfactory-agents ★0 push 12-18、fore-rsi ★3 push 12-19、inference-harness-radar ★0 无新活动、GaryTang32/RSI ★6 push 12-18、TsinghuaJunYin 双仓 ★17/★11）——github.com 直连超时为通道现象非死链，一律以 API 为准",
+    "counts": {
+      "catalog_entry_lines_total": 277,
+      "new_entries": 26,
+      "papers": 13,
+      "open_source_projects": 9,
+      "collections": 1,
+      "pending_observation": 3,
+      "readme_v7_entries_per_locale": 277,
+      "per_section": {
+        "Contents": 0,
+        "综述与理论奠基": 15,
+        "模型级核心方法": 28,
+        "Harness级核心论文": 64,
+        "开源项目（框架与工具）": 76,
+        "基准与评测": 24,
+        "相关合集": 17,
+        "博客与讨论": 17,
+        "待核验": 36,
+        "核验说明与必交项": 0
+      }
+    },
+    "reconstruction_note": "12-19 扫描槽完成抓取与 catalog 合并（mtime 21:00）后未落盘统计段/audit 节/README 同步；本 audit 节由 12-20 14:00 收口槽按 catalog 批次8 标记行 × raw 文件 mtime 程序化生成，非手工转录。上槽报告称 277 条目行经本槽机械复核成立（grep -cE '^- \\[' 全文 287 行 = TOC 9 行 + 说明行 1 行 + 条目 277 行；06:00 复盘的 286 口径未排除 TOC 锚点行，本槽按机械分类口径修正）。"
+  },
+  "generated_at_batch8_closeout": "2026-12-20T14:33:16+08:00"
 }

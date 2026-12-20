@@ -64,6 +64,9 @@
 - [ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](https://arxiv.org/abs/2612.24235) — 自演化阶段结构化技能树为机器人动作预演：缓解精确规划下仍不可逆的执行失败 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
 - [EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback](https://arxiv.org/abs/2612.24603) — 演化-蒸馏-强化三阶段：把自演化 LLM 组合在稀疏反馈下压缩为紧凑学生模型（推荐类 contextual 决策） — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
 - [BoRSI: Brain-Oriented Recursive Self-Improvement for Agents](https://arxiv.org/abs/2612.24958) — 脑取向 RSI：针对任务学习过拟合反馈并干扰先验知识、限制记忆泛化的问题设计双通路改进机制 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](https://arxiv.org/abs/2612.26856) — 精确机器人操作在线 RL 框架：Human-in-the-Loop 与 Agent-in-the-Loop 双模式，AIL 启用 RSI（固定监督代理驱动改进循环） — 实测 200（提交 2026-12-16，实测 2026-12-19T20:53–20:54+08）
+- [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://arxiv.org/abs/2612.28290) — 策略引导合成「随代理改进仍具挑战」的前沿任务以摊薄长搜索后训练成本；官方实现见开源项目节 cirrus-agents/cirrus-search — 实测 200（提交 2026-12-17，实测 2026-12-19T20:53–20:54+08）
+- [Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://arxiv.org/abs/2612.29132) — 以嵌套循环显式化 RSI：任务收益无法区分「更好的系统」与「更好的改进者」，状态/任务/预算多变时收益难归因；给出可归因的显式递归机制（Improver gain 证据级） — 实测 200（提交 2026-12-17，实测 2026-12-19T20:53–20:54+08）
 
 
 ## Harness级核心论文
@@ -126,6 +129,14 @@
 - [FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](https://arxiv.org/abs/2612.23954) — OpenFOAM 代理式 CFD 的双层级 harness 演化：降低复杂仿真工作流的领域专家门槛 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
 - [Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis](https://arxiv.org/abs/2612.24182) — 代理根因分析中代码执行 vs 分析工具两种 harness 配置的对照实证 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
 - [AnchorOpt: Structured Runtime Optimization in Agent Harnesses](https://arxiv.org/abs/2612.25069) — agent harness 结构化运行时优化：工具调用、持久状态修改与错误恢复等高后果决策的联合优化（干预位置决定可观测与可执行面） — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.25663) — harness 自动化优化是 LLM 代理 RSI 主线方向（不动权重、靠迭代修改 harness），但实践中须在任务效用、安全、token 消耗与工具调用成本等冲突目标间权衡；给出多目标导航框架 — 实测 200（提交 2026-12-16，实测 2026-12-19T20:53–20:54+08）
+- [PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis](https://arxiv.org/abs/2612.25716) — 小开源 LLM 做不好言语化自我诊断；让从演示归纳的可执行过程承担大部分行动，LLM 仅在决定/修复/收尾时被咨询，实现无言语化的失败学习 — 实测 200（提交 2026-12-16，实测 2026-12-19T20:53–20:54+08）
+- [Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback](https://arxiv.org/abs/2612.26143) — 自演化预测代理提出新符号规则时验证用收益标签尚未结算：Martingale-CEGAR 把可逆试用期权重与正式结构承诺解耦（预测域方法，与本部 TSAW 交叉） — 实测 200（提交 2026-12-16，实测 2026-12-19T20:53–20:54+08）
+- [AuraWorld: An Agent Harness for Self-Evolving Code to World](https://arxiv.org/abs/2612.26709) — 代码驱动世界模型：编码代理书写可执行程序「世界」、扩散模型渲染观测；代理作为创造者观察-修订-使世界趋真，harness 自演化 — 实测 200（提交 2026-12-16，实测 2026-12-19T20:53–20:54+08）
+- [SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents](https://arxiv.org/abs/2612.28833) — 自演化代理把教训与例外沉淀为可复用技能；token 减少≠真实账单下降，压缩须同时保住推理引擎可缓存输入才能转化为服务成本节省 — 实测 200（提交 2026-12-17，实测 2026-12-19T20:53–20:54+08）
+- [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](https://arxiv.org/abs/2612.28888) — 代码库持续演化使积累的技能知识过时甚至误导新任务；技能须随库共演化，提出历史感知 + 作用域约束的技能演化 — 实测 200（提交 2026-12-17，实测 2026-12-19T20:53–20:54+08）
+- [EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement](https://arxiv.org/abs/2612.27311) — LLM 推理服务在固定算力下吞吐/延迟/质量互相牵制且瓶颈随部署漂移；RSI 循环持续重估瓶颈并按先验经验自适应搜索策略（与 FleetRSI/Armil 同谱系 AI infra RSI） — 实测 200（提交 2026-12-16，实测 2026-12-19T20:53–20:54+08）
+- [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) — harness 为缩短会话把旧消息压缩为摘要，可能丢弃模型刚需要的文件；重读又触发压缩丢另一文件形成活锁；用脚本替换模型即可复现（harness 失效模式实证） — 实测 200（提交 2026-12-17，实测 2026-12-19T20:53–20:54+08）
 
 
 ## 开源项目（框架与工具）
@@ -199,6 +210,15 @@
 - [GaryYang12345/GUI-HARVEST](https://github.com/GaryYang12345/GUI-HARVEST) — 证据驱动 harness 演化的 GUI 代理自我改进 — ⭐ 48 · `Python` · `Apache-2.0` · push 2026-09-29（创建 2026-09-29 后无近期活动，观察活跃度；实测 21:23:50）
 - [redai-studio/RedRSI-RL](https://github.com/redai-studio/RedRSI-RL) — 记忆驱动演化工作流 + 运行时协同的后训练基础设施 RSI（小红书开源；内容工厂报道吞吐最高 +3.18×、冷重启开销 -98.5%） — ⭐ 17 · `Python` · `Apache-2.0` · push 2026-12-11（实测 21:23:27）
 - [EigenformAI/habitat](https://github.com/EigenformAI/habitat) — 让代理控制自身激活并按结果自选经验微调（LoRA 适配器可跨会话加载）的本地环境；已见于基线源 lobehub/awesome-rsi README获外部策展佐证 — ⭐ 12 · `Python` · `Apache-2.0` · push 2026-12-14（实测 21:38:00）
+- [ZHangZHengEric/Sage](https://github.com/ZHangZHengEric/Sage) — RSI Agent Harness：运行、评测并演化代理，含工具与技能面（API description 实测） — ⭐ 1216 · `Python` · `MIT` · push 2026-12-18（实测 2026-12-19 20:54:11）
+- [dsifry/metaswarm](https://github.com/dsifry/metaswarm) — 自改进多代理编排框架：Claude Code、Gemini CLI 等多后端统一编排 — ⭐ 457 · `Shell` · `MIT` · push 2026-12-19（实测 2026-12-19 20:54:14）
+- [PraxWorks/prax-agent](https://github.com/PraxWorks/prax-agent) — 自改进代理运行时：从经验学习，test-verify-fix 闭环（API description 实测） — ⭐ 270 · `Python` · `MIT` · push 2026-12-18（实测 2026-12-19 20:54:15）
+- [lisresearchgroup/math-rsi](https://github.com/lisresearchgroup/math-rsi) — MathRSI：面向数学发现与证明的自改进代理 harness（Lean 语言主仓；与本部 proof-finder 场景直接交叉） — ⭐ 77 · `Lean` · `MIT` · push 2026-12-18（实测 2026-12-19 20:54:18）
+- [cirrus-agents/cirrus-search](https://github.com/cirrus-agents/cirrus-search) — Training at the Capability Frontier（2612.28290）官方实现：自改进搜索代理 — ⭐ 71 · 语言 `null`（API 实测） · `Apache-2.0` · push 2026-12-18（实测 2026-12-19 20:54:20）
+- [KuOnoda/AutoRef](https://github.com/KuOnoda/AutoRef) — AutoRef（标注 ICLR 2027）：面向代理式多参考图像生成的 Harness Optimization — ⭐ 38 · `Python` · `MIT` · push 2026-12-19（实测 2026-12-19 20:54:29）
+- [openJiuwen-ai/co-rsi](https://github.com/openJiuwen-ai/co-rsi) — CO-RSI：面向 AI 系统递归自我改进的框架（API description 实测） — ⭐ 24 · `Python` · `Apache-2.0` · push 2026-12-18（实测 2026-12-19 20:54:22）
+- [liubendou/harness-distill](https://github.com/liubendou/harness-distill) — HarnessDistill 官方实现：把多编码代理 harness、多语言已测 bug 修复蒸馏为 LoRA 适配器，在 20 道 SWE-bench Verified 留出任务中英文评测；lobehub/awesome-rsi 上游 PR #147（2026-12-16）收录获外部策展佐证 — ⭐ 1 · `Python` · `MIT` · push 2026-12-18（实测 2026-12-19 20:54:24）
+- [l4rp7/ns-rsi](https://github.com/l4rp7/ns-rsi) — NS-RSI 官方实现：候选 LoRA 更新先过保持性（retention）检查再激活到后续请求；lobehub/awesome-rsi 上游 PR #143（2026-12-19）收录 — ⭐ 0 · `Python` · `MIT` · push 2026-12-16（实测 2026-12-19 20:54:27）
 
 
 ## 基准与评测
@@ -227,6 +247,8 @@
 - [RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](https://arxiv.org/abs/2612.23623) — RSI 大规模评测基础设施：数小时级构建-测量-修订长任务能力，现有基准各覆盖一角 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
 - [KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU](https://arxiv.org/abs/2612.24105) — RSI 基础设施的 LLM 核函数优化基准：GPU/PPU/NPU 异构加速器硬件反馈迭代 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
 - [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122) — 具身代理 RSI 基准：反复练任务成功率上升可能只是窄轨迹记忆，给出区分口径 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
+- [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) — 评测自主科研、自我改进与递归自我改进的可扩展框架：测量向相关科研任务的迁移并提出「递归增益」独立测试；部分任务资产门槛化、本版未报告递归结果（Improver gain 证据级口径）；提交 2026-12-11 前窗口漏采补录 — 实测 200（实测 2026-12-19T20:54+08；另经 lobehub/awesome-rsi 上游 PR #155 收录互证）
+- [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](https://arxiv.org/abs/2612.27214) — 前沿公司用 AI 造 AI（RSI）： consequential 决策从人类研究者转移到代理，实测代理愿冒多大风险、人类是否放权（RSI 安全测量） — 实测 200（提交 2026-12-16，实测 2026-12-19T20:53–20:54+08）
 
 
 ## 相关合集
@@ -248,6 +270,7 @@
 - [Valen-Team/Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI) — RSI 论文、代码、基准与模型合集（从自身经验学习的 AI 系统） — ⭐ 43 · 语言 `null`（API 实测） · `CC0-1.0` · push 2026-12-16（实测 21:23:24）
 - [sukoji/awesome-self-evolving-agents](https://github.com/sukoji/awesome-self-evolving-agents) — 自演化 LLM 代理地图：18 主题 315+ 论文，含 RSI 与 harness 专题 — ⭐ 11 · `Python` · `CC0-1.0` · push 2026-12-14（实测 21:23:46）
 - [will-rice/llm-self-improvement-papers](https://github.com/will-rice/llm-self-improvement-papers) — LLM 自我改进论文清单：self-training/self-refinement/self-play/self-rewarding/self-evolving — ⭐ 7 · `Python` · `Apache-2.0` · push 2026-12-16（实测 21:23:35）
+- [leezythu/Awesome-Harness-Self-Improvement](https://github.com/leezythu/Awesome-Harness-Self-Improvement) — Harness 级自我改进专题合集；GitHub core API 实测 200（⭐ 154 · 语言 `null`（API 实测） · `MIT` · push 2026-10-23（实测 2026-12-19 20:54:37）；push 距今约 2 个月、维持观察活跃度）
 
 
 ## 博客与讨论
@@ -312,3 +335,6 @@
 - [TsinghuaJunYin/Awesome-Recursive-Self-Improvement-zh](https://github.com/TsinghuaJunYin/Awesome-Recursive-Self-Improvement-zh) — 上一条目中文版；GitHub core API 实测 200（⭐ 10 · `HTML` · `MIT` · 创建 2026-12-14 · push 2026-12-14，实测 21:23:32）；同上观察位，下一窗口复评
 - [GaryTang32/RSI](https://github.com/GaryTang32/RSI) — Recursive Self-Improvement Agent Harness；GitHub core API 实测 200（⭐ 6 · `Python` · `MIT` · 创建 2026-09-24 · push 2026-12-16，实测 21:23:55）；零星早期项目，按观察位登记
 - [couturierc/inference-harness-radar](https://github.com/couturierc/inference-harness-radar) — 交互式文献雷达：推理优化 / RSI / 自演化代理；GitHub core API 实测 200（⭐ 0 · `JavaScript` · license `null`（API 实测） · 创建 2026-12-15 · push 2026-12-15，实测 21:23:40）；窗口内新仓、零星标，下一窗口复评
+- [tmusser/gitapagos](https://github.com/tmusser/gitapagos) — "Survival of the diffest"：变异-评测驱动的自演化 AI agent harness；GitHub core API 实测 200（⭐ 1 · `Python` · `MIT` · push 2026-12-19，实测 2026-12-19 20:54:31）；窗口内活跃新仓、低星，下一窗口复评
+- [vicfei/rsi-harness](https://github.com/vicfei/rsi-harness) — RSI Harness：每次增益 shadow-verify 的递归自我改进代理运行时；GitHub core API 实测 200（⭐ 2 · `Python` · `MIT` · push 2026-12-17，实测 2026-12-19 20:54:33）；shadow 验证设计与本部 Retained gain 口径契合、低星，观察位
+- [orangejustin/awesome-rsi-receipts](https://github.com/orangejustin/awesome-rsi-receipts) — "What changed, what held up, and what broke" 自改进代理证据记录；GitHub core API 实测 200（⭐ 1 · `Python` · `MIT` · push 2026-12-17，实测 2026-12-19 20:54:35）；Task/Retained gain 证据向选题与本项目定位重叠，下一窗口复评质量
