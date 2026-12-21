@@ -3389,5 +3389,80 @@
     },
     "reconstruction_note": "12-19 扫描槽完成抓取与 catalog 合并（mtime 21:00）后未落盘统计段/audit 节/README 同步；本 audit 节由 12-20 14:00 收口槽按 catalog 批次8 标记行 × raw 文件 mtime 程序化生成，非手工转录。上槽报告称 277 条目行经本槽机械复核成立（grep -cE '^- \\[' 全文 287 行 = TOC 9 行 + 说明行 1 行 + 条目 277 行；06:00 复盘的 286 口径未排除 TOC 锚点行，本槽按机械分类口径修正）。"
   },
+  "incremental_20261221": {
+    "window": "2026-12-21",
+    "trigger": "所有者要求（item 178，经 vivi handoff 交办）：将 redai-studio/RedRSI-Serve 收录进 awesome-rsi；按合集「同一项目的论文与官方代码仓分列收录、各计一次」规则同步收录技术报告 arXiv:2612.18163",
+    "counts": {
+      "catalog_entry_lines_after": 279,
+      "verified_after": 243,
+      "pending_after": 36,
+      "delta_included": 2,
+      "delta_pending": 0,
+      "readme_entries_per_locale": 279,
+      "per_section": {
+        "Contents": 0,
+        "综述与理论奠基": 15,
+        "模型级核心方法": 28,
+        "Harness级核心论文": 65,
+        "开源项目（框架与工具）": 77,
+        "基准与评测": 24,
+        "相关合集": 17,
+        "博客与讨论": 17,
+        "待核验": 36
+      }
+    },
+    "new_included": [
+      {
+        "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+        "url": "https://arxiv.org/abs/2612.18163",
+        "section": "Harness级核心论文",
+        "subcategory": null,
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-21T11:00+08:00",
+        "observed": {
+          "submitted": "2026-12-11",
+          "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving"
+        },
+        "locale_line_parity": "root+en+es+fr+hi"
+      },
+      {
+        "title": "redai-studio/RedRSI-Serve",
+        "url": "https://github.com/redai-studio/RedRSI-Serve",
+        "section": "开源项目（框架与工具）",
+        "subcategory": null,
+        "http_status": "200",
+        "verify_channel": "github_core_api + raw LICENSE/NOTICE/README_zh",
+        "verified_at": "2026-12-21T11:00+08:00",
+        "observed": {
+          "stars": 124,
+          "forks": 21,
+          "language": "Python",
+          "created_at": "2026-12-10T08:37:41Z",
+          "pushed_at": "2026-12-15T09:29:31Z",
+          "archived": false,
+          "default_branch": "main",
+          "github_api_license": "NOASSERTION"
+        },
+        "locale_line_parity": "root+en+es+fr+hi"
+      }
+    ],
+    "duplicate_check": {
+      "catalog_url_hits_for_redrsi_serve": 0,
+      "catalog_url_hits_for_arxiv_2612_18163": 0,
+      "note": "目录已收录同组织近似仓 redai-studio/RedRSI-RL（后训练基础设施 RSI，2026-12-16 收录，独立仓库、独立实体），与本仓不同；RedRSI-Serve 及其技术报告均为首次收录。"
+    },
+    "license_verification": {
+      "github_api_license": "NOASSERTION",
+      "github_api_license_name": "Other",
+      "license_file_sha": "852ee12ce3f4c12e41307d733c253be31ebb6adb",
+      "license_file_size_bytes": 8260,
+      "license_file_verified": "LICENSE 为 Apache License 2.0 全文（含第 1–9 条与 END OF TERMS AND CONDITIONS），末尾附 'Copyright 2026 RedRSI Team / Licensed under the Apache License, Version 2.0' 声明",
+      "notice_verified": "NOTICE 明示 'Licensed under the Apache License, Version 2.0'，并逐项列明 engines/ 补丁的上游归属（SGLang、vLLM、vLLM-Ascend、Qwen，均为 Apache-2.0 或 MIT）",
+      "readme_badge": "Apache-2.0",
+      "conclusion": "实际许可为 Apache-2.0；GitHub API license=NOASSERTION 系识别问题，不构成收录障碍。README 条目按 LICENSE 文件实测记为 Apache-2.0，并保留 API 原值注释。"
+    },
+    "generated_at": "2026-12-21T11:05:00+08:00"
+  },
   "generated_at_batch8_closeout": "2026-12-20T14:33:16+08:00"
 }

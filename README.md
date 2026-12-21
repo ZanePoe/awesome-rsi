@@ -139,6 +139,8 @@
 - [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) — harness 为缩短会话把旧消息压缩为摘要，可能丢弃模型刚需要的文件；重读又触发压缩丢另一文件形成活锁；用脚本替换模型即可复现（harness 失效模式实证） — 实测 200（提交 2026-12-17，实测 2026-12-19T20:53–20:54+08）
 
 
+- [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](https://arxiv.org/abs/2612.18163) — 面向生产级 LLM/VLM 推理服务的 Infra RSI：双演化多智能体工作流 + 引擎协同设计（受限编辑、端到端无损精度门禁、验证任务调度器与常驻权重/编译图缓存热更新），覆盖算子核函数、计算图、请求调度与集合通信，原生适配 SGLang/vLLM/vLLM-Ascend；官方仓见开源项目节（按规范分列各计一次） — 实测 200（提交 2026-12-11，实测 2026-12-21T11:00+08）
+
 ## 开源项目（框架与工具）
 
 - [jennyzzt/dgm](https://github.com/jennyzzt/dgm) — Darwin Gödel Machine 官方实现：开放式档案进化的自改写编码代理 — ⭐ 2550 · `Python` · `Apache-2.0` · push 2025-08-13
@@ -220,6 +222,8 @@
 - [liubendou/harness-distill](https://github.com/liubendou/harness-distill) — HarnessDistill 官方实现：把多编码代理 harness、多语言已测 bug 修复蒸馏为 LoRA 适配器，在 20 道 SWE-bench Verified 留出任务中英文评测；lobehub/awesome-rsi 上游 PR #147（2026-12-16）收录获外部策展佐证 — ⭐ 1 · `Python` · `MIT` · push 2026-12-18（实测 2026-12-19 20:54:24）
 - [l4rp7/ns-rsi](https://github.com/l4rp7/ns-rsi) — NS-RSI 官方实现：候选 LoRA 更新先过保持性（retention）检查再激活到后续请求；lobehub/awesome-rsi 上游 PR #143（2026-12-19）收录 — ⭐ 0 · `Python` · `MIT` · push 2026-12-16（实测 2026-12-19 20:54:27）
 
+
+- [redai-studio/RedRSI-Serve](https://github.com/redai-studio/RedRSI-Serve) — RedRSI-Serve 官方仓：面向生产级 LLM/VLM 推理服务的 Infra RSI 开源系统（多智能体自进化工作流 + SGLang/vLLM/vLLM-Ascend 热更新推理引擎 + 8 大场景无损优化引擎包；技术报告见 Harness 级核心论文节，按规范分列各计一次） — ⭐ 124 · `Python` · `Apache-2.0` · push 2026-12-15（实测 2026-12-21T11:00+08；LICENSE 文件实测 Apache-2.0，GitHub API license=NOASSERTION）
 
 ## 基准与评测
 

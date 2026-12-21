@@ -135,6 +135,8 @@
 - [EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement](https://arxiv.org/abs/2612.27311) — LLM inference serving trades off throughput/latency/quality under fixed compute while bottlenecks drift per deployment; an RSI loop continuously re-estimates the bottleneck and adapts search policy from prior experience (same AI-infra RSI lineage as FleetRSI/Armil) — verified 200 (submitted 2026-12-16, verified 2026-12-19T20:53–20:54+08)
 - [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) — To shorten sessions a harness compresses old messages into summaries, possibly dropping the file the model just needs; re-reading triggers compression that drops another file, forming a livelock — reproducible even with a script replacing the model (empirical harness failure mode) — verified 200 (submitted 2026-12-17, verified 2026-12-19T20:53–20:54+08)
 
+- [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](https://arxiv.org/abs/2612.18163) — Infra RSI for production LLM/VLM serving: a dual-evolving multi-agent workflow co-designed with the serving engine (confined edits, an end-to-end lossless fidelity gate, a verification task scheduler and hot updates backed by persistent weight and compiled-graph caches), spanning operator kernels, computation graphs, request schedulers and collective communication with native SGLang/vLLM/vLLM-Ascend support; official repo in the open-source section (listed separately per convention) — verified 200 (submitted 2026-12-11, verified 2026-12-21T11:00+08)
+
 ## Open-Source Projects (Frameworks and Tools)
 
 - [jennyzzt/dgm](https://github.com/jennyzzt/dgm) — Official Darwin Gödel Machine implementation: self-rewriting coding agents evolving via an open-ended archive — ⭐ 2550 · `Python` · `Apache-2.0` · push 2025-08-13
@@ -215,6 +217,8 @@
 - [openJiuwen-ai/co-rsi](https://github.com/openJiuwen-ai/co-rsi) — CO-RSI: framework for recursive self-improvement of AI systems (per the API description) — ⭐ 24 · `Python` · `Apache-2.0` · push 2026-12-18, verified 2026-12-19 20:54:22
 - [liubendou/harness-distill](https://github.com/liubendou/harness-distill) — Official HarnessDistill implementation: distils multi-coding-agent harnesses and tested multilingual bug fixes into LoRA adapters, evaluated on 20 held-out SWE-bench Verified tasks in Chinese and English; upstream PR #147 (2026-12-16) to lobehub/awesome-rsi corroborates external curation — ⭐ 1 · `Python` · `MIT` · push 2026-12-18, verified 2026-12-19 20:54:24
 - [l4rp7/ns-rsi](https://github.com/l4rp7/ns-rsi) — Official NS-RSI implementation: candidate LoRA updates pass a retention check before being activated for subsequent requests; listed via upstream PR #143 (2026-12-19) to lobehub/awesome-rsi — ⭐ 0 · `Python` · `MIT` · push 2026-12-16, verified 2026-12-19 20:54:27
+
+- [redai-studio/RedRSI-Serve](https://github.com/redai-studio/RedRSI-Serve) — Official RedRSI-Serve repository: an open-source Infra RSI system for production LLM/VLM serving (multi-agent self-evolving workflow + hot-updating SGLang/vLLM/vLLM-Ascend inference engine + 8 scenario lossless-optimization engine packs; technical report in the Harness-Level Core Papers section, listed separately per convention) — ⭐ 124 · `Python` · `Apache-2.0` · push 2026-12-15 (verified 2026-12-21T11:00+08; LICENSE file verified Apache-2.0, GitHub API license=NOASSERTION)
 
 ## Benchmarks and Evaluation
 
