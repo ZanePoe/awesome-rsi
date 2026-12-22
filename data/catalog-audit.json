@@ -3464,5 +3464,543 @@
     },
     "generated_at": "2026-12-21T11:05:00+08:00"
   },
-  "generated_at_batch8_closeout": "2026-12-20T14:33:16+08:00"
+  "generated_at_batch8_closeout": "2026-12-20T14:33:16+08:00",
+  "batch9_window_20261222": {
+    "window": "2026-12-19 -> 2026-12-22",
+    "generated_at": "2026-12-22T21:22:17+08:00",
+    "plane_work_item": "25404109-70ed-4a1b-8fec-4a4aad715fc2 (RSIAW-2)",
+    "raw_snapshot": "reports/rsia-b9-raw-20261222/",
+    "dual_source": {
+      "content_factory": "search_and_dedupe.sh 绝对路径调用，DATE_FROM=2026-12-19 DATE_TO=2026-12-22，8 查询全部 rc=0；cf-summary.txt 与 cf-*.json 落盘。",
+      "web_academic_open_source": "native web_search data.web=[]；SearXNG 4 查询均 results=[]（unresponsive_engines 超时）；arXiv API 4 查询 submittedDate descending，abs 页 23/23 HTTP 200；GitHub rate_limit/commits/search 成功，核心验证 13/13 HTTP 200，旧待核验 GitHub 9/9 API 200。"
+    },
+    "new_included": [
+      {
+        "title": "Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement",
+        "url": "https://arxiv.org/abs/2612.31822",
+        "section": "综述与理论奠基",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:04:45+08:00",
+        "observed": {
+          "submitted": "2026-12-19",
+          "title": "Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.31822.html"
+      },
+      {
+        "title": "Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents",
+        "url": "https://arxiv.org/abs/2612.32082",
+        "section": "模型级核心方法",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:04:47+08:00",
+        "observed": {
+          "submitted": "2026-12-19",
+          "title": "Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.32082.html"
+      },
+      {
+        "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+        "url": "https://arxiv.org/abs/2612.32345",
+        "section": "模型级核心方法",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:04:50+08:00",
+        "observed": {
+          "submitted": "2026-12-19",
+          "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.32345.html"
+      },
+      {
+        "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+        "url": "https://arxiv.org/abs/2612.33056",
+        "section": "模型级核心方法",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:04:53+08:00",
+        "observed": {
+          "submitted": "2026-12-20",
+          "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.33056.html"
+      },
+      {
+        "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+        "url": "https://arxiv.org/abs/2612.33075",
+        "section": "模型级核心方法",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:04:55+08:00",
+        "observed": {
+          "submitted": "2026-12-20",
+          "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.33075.html"
+      },
+      {
+        "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents",
+        "url": "https://arxiv.org/abs/2612.35114",
+        "section": "模型级核心方法",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:04:57+08:00",
+        "observed": {
+          "submitted": "2026-12-21",
+          "title": "CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.35114.html"
+      },
+      {
+        "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+        "url": "https://arxiv.org/abs/2612.35479",
+        "section": "模型级核心方法",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:00+08:00",
+        "observed": {
+          "submitted": "2026-12-21",
+          "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.35479.html"
+      },
+      {
+        "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+        "url": "https://arxiv.org/abs/2612.32088",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:02+08:00",
+        "observed": {
+          "submitted": "2026-12-19",
+          "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.32088.html"
+      },
+      {
+        "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents",
+        "url": "https://arxiv.org/abs/2612.32722",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:06+08:00",
+        "observed": {
+          "submitted": "2026-12-20",
+          "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.32722.html"
+      },
+      {
+        "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+        "url": "https://arxiv.org/abs/2612.33053",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:08+08:00",
+        "observed": {
+          "submitted": "2026-12-20",
+          "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.33053.html"
+      },
+      {
+        "title": "Recursive Autonomous Science through Self-Improving Agent Harnessing",
+        "url": "https://arxiv.org/abs/2612.33746",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:11+08:00",
+        "observed": {
+          "submitted": "2026-12-20",
+          "title": "Recursive Autonomous Science through Self-Improving Agent Harnessing"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.33746.html"
+      },
+      {
+        "title": "TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement",
+        "url": "https://arxiv.org/abs/2612.34417",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:13+08:00",
+        "observed": {
+          "submitted": "2026-12-21",
+          "title": "TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.34417.html"
+      },
+      {
+        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+        "url": "https://arxiv.org/abs/2612.25282",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:16+08:00",
+        "observed": {
+          "submitted": "2026-12-15",
+          "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.25282.html"
+      },
+      {
+        "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+        "url": "https://arxiv.org/abs/2612.18215",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:18+08:00",
+        "observed": {
+          "submitted": "2026-12-11",
+          "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.18215.html"
+      },
+      {
+        "title": "SEIS: Self-Evolving Inference Systems",
+        "url": "https://arxiv.org/abs/2610.04646",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:20+08:00",
+        "observed": {
+          "submitted": "2026-10-03",
+          "title": "SEIS: Self-Evolving Inference Systems"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2610.04646.html"
+      },
+      {
+        "title": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills",
+        "url": "https://arxiv.org/abs/2605.23904",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:07:30+08:00",
+        "observed": {
+          "submitted": "2026-05-22",
+          "title": "SkillOpt: Executive Strategy for Self-Evolving Agent Skills"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2605.23904.html"
+      },
+      {
+        "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+        "url": "https://arxiv.org/abs/2603.28052",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:07:32+08:00",
+        "observed": {
+          "submitted": "2026-03-30",
+          "title": "Meta-Harness: End-to-End Optimization of Model Harnesses"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2603.28052.html"
+      },
+      {
+        "title": "RSIHub: A Composable Framework for Agent-Evolution Methods",
+        "url": "https://arxiv.org/abs/2610.32253",
+        "section": "Harness级核心论文",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:07:38+08:00",
+        "observed": {
+          "submitted": "2026-10-23",
+          "title": "RSIHub: A Composable Framework for Agent-Evolution Methods"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2610.32253.html"
+      },
+      {
+        "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers",
+        "url": "https://arxiv.org/abs/2612.32598",
+        "section": "基准与评测",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:23+08:00",
+        "observed": {
+          "submitted": "2026-12-19",
+          "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.32598.html"
+      },
+      {
+        "title": "The Winner's Curse in Recursive Self-Improvement",
+        "url": "https://arxiv.org/abs/2612.35155",
+        "section": "基准与评测",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:25+08:00",
+        "observed": {
+          "submitted": "2026-12-21",
+          "title": "The Winner's Curse in Recursive Self-Improvement"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.35155.html"
+      },
+      {
+        "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
+        "url": "https://arxiv.org/abs/2612.35297",
+        "section": "基准与评测",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:05:28+08:00",
+        "observed": {
+          "submitted": "2026-12-21",
+          "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2612.35297.html"
+      },
+      {
+        "title": "Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering",
+        "url": "https://arxiv.org/abs/2607.28568",
+        "section": "模型级核心方法",
+        "http_status": "200",
+        "verify_channel": "arxiv_abs_page + arXiv export API",
+        "verified_at": "2026-12-22T21:07:36+08:00",
+        "observed": {
+          "submitted": "2026-07-30",
+          "title": "Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering"
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/arxiv-abs/2607.28568.html"
+      },
+      {
+        "title": "FrontisAI/OpenRSI",
+        "url": "https://github.com/FrontisAI/OpenRSI",
+        "section": "开源项目（框架与工具）",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:05:34+08:00",
+        "observed": {
+          "stars": 956,
+          "language": "Python",
+          "license_spdx": "NOASSERTION",
+          "pushed_at": "2026-12-21T07:03:34Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/FrontisAI_OpenRSI.json"
+      },
+      {
+        "title": "NousResearch/hermes-agent-self-evolution",
+        "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
+        "section": "开源项目（框架与工具）",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:05:36+08:00",
+        "observed": {
+          "stars": 6067,
+          "language": "Python",
+          "license_spdx": "MIT",
+          "pushed_at": "2026-12-22T11:50:01Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/NousResearch_hermes-agent-self-evolution.json"
+      },
+      {
+        "title": "microsoft/SkillOpt",
+        "url": "https://github.com/microsoft/SkillOpt",
+        "section": "开源项目（框架与工具）",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:05:38+08:00",
+        "observed": {
+          "stars": 20230,
+          "language": "Python",
+          "license_spdx": "MIT",
+          "pushed_at": "2026-12-22T02:11:37Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/microsoft_SkillOpt.json"
+      },
+      {
+        "title": "InferMatrixLab/InferRSI",
+        "url": "https://github.com/InferMatrixLab/InferRSI",
+        "section": "开源项目（框架与工具）",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:05:41+08:00",
+        "observed": {
+          "stars": 321,
+          "language": "Python",
+          "license_spdx": "Apache-2.0",
+          "pushed_at": "2026-12-22T12:49:53Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/InferMatrixLab_InferRSI.json"
+      },
+      {
+        "title": "simple-agent-lab/RSIHub",
+        "url": "https://github.com/simple-agent-lab/RSIHub",
+        "section": "开源项目（框架与工具）",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:05:44+08:00",
+        "observed": {
+          "stars": 421,
+          "language": "Python",
+          "license_spdx": "Apache-2.0",
+          "pushed_at": "2026-12-21T05:45:53Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/simple-agent-lab_RSIHub.json"
+      },
+      {
+        "title": "RUC-NLPIR/FlashRSI",
+        "url": "https://github.com/RUC-NLPIR/FlashRSI",
+        "section": "开源项目（框架与工具）",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:05:46+08:00",
+        "observed": {
+          "stars": 526,
+          "language": "Python",
+          "license_spdx": "Apache-2.0",
+          "pushed_at": "2026-12-20T01:33:21Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/RUC-NLPIR_FlashRSI.json"
+      },
+      {
+        "title": "stanford-iris-lab/meta-harness",
+        "url": "https://github.com/stanford-iris-lab/meta-harness",
+        "section": "开源项目（框架与工具）",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:05:49+08:00",
+        "observed": {
+          "stars": 1909,
+          "language": "Python",
+          "license_spdx": "MIT",
+          "pushed_at": "2026-12-20T21:16:16Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/stanford-iris-lab_meta-harness.json"
+      },
+      {
+        "title": "open-agent-infra/RSInfer",
+        "url": "https://github.com/open-agent-infra/RSInfer",
+        "section": "开源项目（框架与工具）",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:05:51+08:00",
+        "observed": {
+          "stars": 319,
+          "language": "Python",
+          "license_spdx": "Apache-2.0",
+          "pushed_at": "2026-12-20T16:20:49Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/open-agent-infra_RSInfer.json"
+      },
+      {
+        "title": "HKUDS/AgentPilot",
+        "url": "https://github.com/HKUDS/AgentPilot",
+        "section": "开源项目（框架与工具）",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:05:54+08:00",
+        "observed": {
+          "stars": 8179,
+          "language": "Python",
+          "license_spdx": "MIT",
+          "pushed_at": "2026-12-22T10:02:51Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/HKUDS_AgentPilot.json"
+      },
+      {
+        "title": "ai-boost/awesome-harness-engineering",
+        "url": "https://github.com/ai-boost/awesome-harness-engineering",
+        "section": "相关合集",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:07:49+08:00",
+        "observed": {
+          "stars": 5410,
+          "language": "Python",
+          "license_spdx": "NOASSERTION",
+          "pushed_at": "2026-12-22T09:23:32Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/ai-boost_awesome-harness-engineering.json"
+      },
+      {
+        "title": "pinkbubblebubble/awesome-rsi",
+        "url": "https://github.com/pinkbubblebubble/awesome-rsi",
+        "section": "相关合集",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:07:51+08:00",
+        "observed": {
+          "stars": 61,
+          "language": "null",
+          "license_spdx": "CC0-1.0",
+          "pushed_at": "2026-12-21T22:32:27Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/pinkbubblebubble_awesome-rsi.json"
+      },
+      {
+        "title": "ThreeSR/Awesome-Inference-Time-Scaling",
+        "url": "https://github.com/ThreeSR/Awesome-Inference-Time-Scaling",
+        "section": "相关合集",
+        "http_status": "200",
+        "verify_channel": "github_core_api",
+        "verified_at": "2026-12-22T21:07:53+08:00",
+        "observed": {
+          "stars": 405,
+          "language": "Python",
+          "license_spdx": "MIT",
+          "pushed_at": "2026-12-22T10:29:54Z",
+          "archived": false
+        },
+        "raw_file": "reports/rsia-b9-raw-20261222/gh-core/ThreeSR_Awesome-Inference-Time-Scaling.json"
+      }
+    ],
+    "baseline_reconciled": [
+      {
+        "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+        "url": "https://arxiv.org/abs/2612.18163",
+        "section": "Harness级核心论文",
+        "note": "20:00 sync 已在公开仓收录；本批仅补内部 reports catalog，不重复计入公开仓。"
+      },
+      {
+        "title": "redai-studio/RedRSI-Serve",
+        "url": "https://github.com/redai-studio/RedRSI-Serve",
+        "section": "开源项目（框架与工具）",
+        "note": "20:00 sync 已在公开仓收录；本批仅补内部 reports catalog，不重复计入公开仓。"
+      }
+    ],
+    "duplicates_not_recounted": {
+      "github_channel": [
+        "google-research/dream-rsi（与已收录 zhengkid/Dream-RSI 同实体候选，留 canonical 复核）"
+      ],
+      "content_factory": "媒体转述/摘要不直接入集；SearXNG 0 结果不伪造命中。"
+    },
+    "legacy_pending_retest": {
+      "total": 36,
+      "http_200": 35,
+      "http_429": 1,
+      "non_github_200_but_unreadable": 26,
+      "github_api_200_remain_observation": 9,
+      "promoted": 0,
+      "removed": 0,
+      "raw_file": "reports/rsia-b9-raw-20261222/pending-recheck-results.txt"
+    },
+    "counts": {
+      "total_entry_lines": 313,
+      "verified_entries": 277,
+      "pending_entries": 36,
+      "new_included_count": 34,
+      "baseline_reconciled_count": 2,
+      "per_section": {
+        "综述与理论奠基": 16,
+        "模型级核心方法": 35,
+        "Harness级核心论文": 76,
+        "开源项目（框架与工具）": 86,
+        "基准与评测": 27,
+        "相关合集": 20,
+        "博客与讨论": 17,
+        "待核验": 36
+      }
+    }
+  },
+  "generated_at_batch9": "2026-12-22T21:22:17+08:00"
 }

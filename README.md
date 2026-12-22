@@ -34,6 +34,7 @@
 
 - [Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One](https://arxiv.org/abs/2612.24445) — 无开关 AI 蠕虫分析：可自复制/自改进的智能体系统其停止与检测均无明确手段，RSI 失控面风险案例 — 实测 200（提交 2026-12-15，策展人 abs 页实测 2026-12-16T21:35–21:36+08）
 
+- [Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](https://arxiv.org/abs/2612.31822) — 分析 coupled learning mechanisms 如何共同导致递归自退化（RSD），并提出 largely 从各单机制运行估计其联合性质。 — 实测 200（提交 2026-12-19，批次9 策展人 abs 页实测 2026-12-22T21:04:45+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.31822.html`）
 
 ## 模型级核心方法
 
@@ -68,6 +69,13 @@
 - [Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis](https://arxiv.org/abs/2612.28290) — 策略引导合成「随代理改进仍具挑战」的前沿任务以摊薄长搜索后训练成本；官方实现见开源项目节 cirrus-agents/cirrus-search — 实测 200（提交 2026-12-17，实测 2026-12-19T20:53–20:54+08）
 - [Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://arxiv.org/abs/2612.29132) — 以嵌套循环显式化 RSI：任务收益无法区分「更好的系统」与「更好的改进者」，状态/任务/预算多变时收益难归因；给出可归因的显式递归机制（Improver gain 证据级） — 实测 200（提交 2026-12-17，实测 2026-12-19T20:53–20:54+08）
 
+- [Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents](https://arxiv.org/abs/2612.32082) — SCALE 技能-策略共演化：用 skill-conditioned velocity field 评估候选技能对长期策略演化的影响，缓解 evolutionary stagnation。 — 实测 200（提交 2026-12-19，批次9 策展人 abs 页实测 2026-12-22T21:04:47+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.32082.html`）
+- [MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis](https://arxiv.org/abs/2612.32345) — 多代理算法合成 RSI：任务规划、候选评估与搜索期自我改进，提升 sample efficiency。 — 实测 200（提交 2026-12-19，批次9 策展人 abs 页实测 2026-12-22T21:04:50+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.32345.html`）
+- [Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics](https://arxiv.org/abs/2612.33056) — Latch 通过 latent reasoning dynamics 判断何时值得更新模型参数，权衡频繁更新的成本/过拟合与延迟更新的重建成本。 — 实测 200（提交 2026-12-20，批次9 策展人 abs 页实测 2026-12-22T21:04:53+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.33056.html`）
+- [Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](https://arxiv.org/abs/2612.33075) — RSI-Kernel 两层循环：内层 evidence-guided kernel refine，外层蒸馏可复用规则并初始化后继 optimizer。 — 实测 200（提交 2026-12-20，批次9 策展人 abs 页实测 2026-12-22T21:04:55+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.33075.html`）
+- [CLS-RSI: Complementary Learning Systems for Recursive Self-Improving Agents](https://arxiv.org/abs/2612.35114) — Complementary Learning Systems：fast wake 的 scoped skills/code 经 paired probes 通过，slow sleep Consolidate，减少对已正确回答和未见任务的 collateral regression。 — 实测 200（提交 2026-12-21，批次9 策展人 abs 页实测 2026-12-22T21:04:57+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.35114.html`）
+- [$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver](https://arxiv.org/abs/2612.35479) — 一模型三个嵌套角色：solve task / improve solver / improve improver；weight-space programming 自身，显式目标化 improver 能力。 — 实测 200（提交 2026-12-21，批次9 策展人 abs 页实测 2026-12-22T21:05:00+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.35479.html`）
+- [Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering](https://arxiv.org/abs/2607.28568) — AI4AI model 通过 machine learning engineering，execution-grounded operator training 与 long-horizon evolution，OpenMLE stack testbed。 — 实测 200（提交 2026-07-30，批次9 策展人 abs 页实测 2026-12-22T21:07:36+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2607.28568.html`）
 
 ## Harness级核心论文
 
@@ -140,6 +148,18 @@
 
 
 - [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](https://arxiv.org/abs/2612.18163) — 面向生产级 LLM/VLM 推理服务的 Infra RSI：双演化多智能体工作流 + 引擎协同设计（受限编辑、端到端无损精度门禁、验证任务调度器与常驻权重/编译图缓存热更新），覆盖算子核函数、计算图、请求调度与集合通信，原生适配 SGLang/vLLM/vLLM-Ascend；官方仓见开源项目节（按规范分列各计一次） — 实测 200（提交 2026-12-11，实测 2026-12-21T11:00+08）
+
+- [Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents](https://arxiv.org/abs/2612.32088) — 重复运行分数波动使 lucky runs 与真实 lessons 难区分；EGM 用 labelled execution traces 做 evidence-gated memory。 — 实测 200（提交 2026-12-19，批次9 策展人 abs 页实测 2026-12-22T21:05:02+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.32088.html`）
+- [When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents](https://arxiv.org/abs/2612.32722) — 文本记忆可保留规则却违反规则；simulated desktop/file-sharing 对比 learned memory、neutral text 与 rules alone，研究 safeguards。 — 实测 200（提交 2026-12-20，批次9 策展人 abs 页实测 2026-12-22T21:05:06+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.32722.html`）
+- [From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](https://arxiv.org/abs/2612.33053) — harness evolution 中加入 behavioral specification，分离 desired behavior/context/boundary 与 harness 实现。 — 实测 200（提交 2026-12-20，批次9 策展人 abs 页实测 2026-12-22T21:05:08+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.33053.html`）
+- [Recursive Autonomous Science through Self-Improving Agent Harnessing](https://arxiv.org/abs/2612.33746) — RAS 在闭环实验中改进 agents 自己的 prompts/skills/code harness；按 discovery 与 learning 双维度评分 costly/noisy experimental campaigns。 — 实测 200（提交 2026-12-20，批次9 策展人 abs 页实测 2026-12-22T21:05:11+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.33746.html`）
+- [TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement](https://arxiv.org/abs/2612.34417) — 将长 horizon composite tasks 分解为 Task/Subtask/Manipulation/Step，按失败层归因并回溯，结合 WAM 多层动作与 analytic actions。 — 实测 200（提交 2026-12-21，批次9 策展人 abs 页实测 2026-12-22T21:05:13+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.34417.html`）
+- [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](https://arxiv.org/abs/2612.25282) — batched data streams noisy feedback 下的 rolling-verified RSI：在后续任务测试 proposed rules 并移除不再有效的规则。 — 实测 200（提交 2026-12-15，批次9 策展人 abs 页实测 2026-12-22T21:05:16+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.25282.html`）
+- [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](https://arxiv.org/abs/2612.18215) — memory-driven evolving workflows + runtime co-design 改进 post-training infrastructure；四种 public recipes，但 simulated checks 不能直接度量 hardware throughput。 — 实测 200（提交 2026-12-11，批次9 策展人 abs 页实测 2026-12-22T21:05:18+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.18215.html`）
+- [SEIS: Self-Evolving Inference Systems](https://arxiv.org/abs/2610.04646) — iterative agent sessions 演化完整 mini-sglang engine，代码与报告跨会话继承；报告 3.27× throughput，但无公开 evolved code/session histories。 — 实测 200（提交 2026-10-03，批次9 策展人 abs 页实测 2026-12-22T21:05:20+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2610.04646.html`）
+- [SkillOpt: Executive Strategy for Self-Evolving Agent Skills](https://arxiv.org/abs/2605.23904) — 把 skill document 视为冻结 agent 的可训练状态；separate optimizer model 做 bounded edits，held-out validation 严格增益通过，部署无 inference-time model calls。 — 实测 200（提交 2026-05-22，批次9 策展人 abs 页实测 2026-12-22T21:07:30+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2605.23904.html`）
+- [Meta-Harness: End-to-End Optimization of Model Harnesses](https://arxiv.org/abs/2603.28052) — 固定 base model 上自动搜索 task-specific model harnesses，覆盖 memory/retrieval/context 等模型周围代码的 end-to-end 优化。 — 实测 200（提交 2026-03-30，批次9 策展人 abs 页实测 2026-12-22T21:07:32+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2603.28052.html`）
+- [RSIHub: A Composable Framework for Agent-Evolution Methods](https://arxiv.org/abs/2610.32253) — composable framework for agent-evolution methods：evaluator-driven learning、reproducible lineage 与 controllable modification。 — 实测 200（提交 2026-10-23，批次9 策展人 abs 页实测 2026-12-22T21:07:38+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2610.32253.html`）
 
 ## 开源项目（框架与工具）
 
@@ -225,6 +245,16 @@
 
 - [redai-studio/RedRSI-Serve](https://github.com/redai-studio/RedRSI-Serve) — RedRSI-Serve 官方仓：面向生产级 LLM/VLM 推理服务的 Infra RSI 开源系统（多智能体自进化工作流 + SGLang/vLLM/vLLM-Ascend 热更新推理引擎 + 8 大场景无损优化引擎包；技术报告见 Harness 级核心论文节，按规范分列各计一次） — ⭐ 124 · `Python` · `Apache-2.0` · push 2026-12-15（实测 2026-12-21T11:00+08；LICENSE 文件实测 Apache-2.0，GitHub API license=NOASSERTION）
 
+- [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) — 开放式 RSI 研究 initiative：Meta-Model/Agent Harness/Discovery Harness 通过 meta-evolution 从历史实验改进 AI 系统；官方仓含 OpenMLE/Frontis-MA1 等。 — ⭐ 956 · `Python` · `NOASSERTION` · push 2026-12-21（批次9 core API 实测 2026-12-22T21:05:34+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/FrontisAI_OpenRSI.json`）
+- [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) — 面向 Hermes Agent 的研究工具包：演化技能、工具描述与提示，并用 held-out 任务与回归检查验证变化。 — ⭐ 6067 · `Python` · `MIT` · push 2026-12-22（批次9 core API 实测 2026-12-22T21:05:36+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/NousResearch_hermes-agent-self-evolution.json`）
+- [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) — 冻结模型下的自然语言技能优化器：轨迹驱动编辑、验证门控更新，产出可部署 best_skill.md；论文见 Harness 级节。 — ⭐ 20230 · `Python` · `MIT` · push 2026-12-22（批次9 core API 实测 2026-12-22T21:05:38+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/microsoft_SkillOpt.json`）
+- [InferMatrixLab/InferRSI](https://github.com/InferMatrixLab/InferRSI) — 面向推理优化的通用 RSI 引擎（API description 实测）。 — ⭐ 321 · `Python` · `Apache-2.0` · push 2026-12-22（批次9 core API 实测 2026-12-22T21:05:41+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/InferMatrixLab_InferRSI.json`）
+- [simple-agent-lab/RSIHub](https://github.com/simple-agent-lab/RSIHub) — evaluator-driven、可复现 candidate lineage 与受控修改的文件式演化框架；论文见 Harness 级节。 — ⭐ 421 · `Python` · `Apache-2.0` · push 2026-12-21（批次9 core API 实测 2026-12-22T21:05:44+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/simple-agent-lab_RSIHub.json`）
+- [RUC-NLPIR/FlashRSI](https://github.com/RUC-NLPIR/FlashRSI) — 高效 RSI 研究的统一框架（API description 实测）。 — ⭐ 526 · `Python` · `Apache-2.0` · push 2026-12-20（批次9 core API 实测 2026-12-22T21:05:46+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/RUC-NLPIR_FlashRSI.json`）
+- [stanford-iris-lab/meta-harness](https://github.com/stanford-iris-lab/meta-harness) — Meta-Harness 官方仓：固定基础模型上的任务专用 harness 自动搜索框架与参考实验；论文见 Harness 级节。 — ⭐ 1909 · `Python` · `MIT` · push 2026-12-20（批次9 core API 实测 2026-12-22T21:05:49+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/stanford-iris-lab_meta-harness.json`）
+- [open-agent-infra/RSInfer](https://github.com/open-agent-infra/RSInfer) — RSI-native LLM serving engine，支持 live/compositional/safe self-improvement；与已收录 RSInfer 论文 2612.05815 交叉锚定。 — ⭐ 319 · `Python` · `Apache-2.0` · push 2026-12-20（批次9 core API 实测 2026-12-22T21:05:51+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/open-agent-infra_RSInfer.json`）
+- [HKUDS/AgentPilot](https://github.com/HKUDS/AgentPilot) — 9B strategy model guide larger agents：online policy learning、agent workspaces 与 RSI Arena，聚焦 better next moves 与 token 效率。 — ⭐ 8179 · `Python` · `MIT` · push 2026-12-22（批次9 core API 实测 2026-12-22T21:05:54+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/HKUDS_AgentPilot.json`）
+
 ## 基准与评测
 
 - [openai/mle-bench](https://github.com/openai/mle-bench) — 75 场 Kaggle 竞赛的端到端机器学习工程基准，亦用于追踪模型自我改进能力 — ⭐ 1807 · `Python` · `NOASSERTION` · push 2026-04-24（ICLR 2025）
@@ -254,6 +284,9 @@
 - [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769) — 评测自主科研、自我改进与递归自我改进的可扩展框架：测量向相关科研任务的迁移并提出「递归增益」独立测试；部分任务资产门槛化、本版未报告递归结果（Improver gain 证据级口径）；提交 2026-12-11 前窗口漏采补录 — 实测 200（实测 2026-12-19T20:54+08；另经 lobehub/awesome-rsi 上游 PR #155 收录互证）
 - [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](https://arxiv.org/abs/2612.27214) — 前沿公司用 AI 造 AI（RSI）： consequential 决策从人类研究者转移到代理，实测代理愿冒多大风险、人类是否放权（RSI 安全测量） — 实测 200（提交 2026-12-16，实测 2026-12-19T20:53–20:54+08）
 
+- [Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers](https://arxiv.org/abs/2612.32598) — 12 小时/10,000 美元预算下让 agent post-train production model，在未见专业工作任务上评分最后 checkpoint 相对未训练模型的 lift。 — 实测 200（提交 2026-12-19，批次9 策展人 abs 页实测 2026-12-22T21:05:23+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.32598.html`）
+- [The Winner's Curse in Recursive Self-Improvement](https://arxiv.org/abs/2612.35155) — K edits/m tasks 选最大 observed gain 会高估价值；Double-Checked Acceptance 用交叉验证批次降低偏置，并分析 acceptance conditioning。 — 实测 200（提交 2026-12-21，批次9 策展人 abs 页实测 2026-12-22T21:05:25+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.35155.html`）
+- [CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks](https://arxiv.org/abs/2612.35297) — 45 个真实云运维任务、AWS emulator 与最终状态/安全/成本 programmatic grading，评估 agents 是否能胜任 DevOps。 — 实测 200（提交 2026-12-21，批次9 策展人 abs 页实测 2026-12-22T21:05:28+08:00，raw `reports/rsia-b9-raw-20261222/arxiv-abs/2612.35297.html`）
 
 ## 相关合集
 
@@ -276,6 +309,9 @@
 - [will-rice/llm-self-improvement-papers](https://github.com/will-rice/llm-self-improvement-papers) — LLM 自我改进论文清单：self-training/self-refinement/self-play/self-rewarding/self-evolving — ⭐ 7 · `Python` · `Apache-2.0` · push 2026-12-16（实测 21:23:35）
 - [leezythu/Awesome-Harness-Self-Improvement](https://github.com/leezythu/Awesome-Harness-Self-Improvement) — Harness 级自我改进专题合集；GitHub core API 实测 200（⭐ 154 · 语言 `null`（API 实测） · `MIT` · push 2026-10-23（实测 2026-12-19 20:54:37）；push 距今约 2 个月、维持观察活跃度）
 
+- [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) — AI agent harness engineering Awesome 合集：工具、模式、评测、记忆、MCP、权限、可观测与编排。 — ⭐ 5410 · `Python` · `NOASSERTION` · push 2026-12-22（批次9 core API 实测 2026-12-22T21:07:49+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/ai-boost_awesome-harness-engineering.json`）
+- [pinkbubblebubble/awesome-rsi](https://github.com/pinkbubblebubble/awesome-rsi) — evidence-aware RSI research/agents/harnesses/benchmarks/safety 精选合集。 — ⭐ 61 · `null` · `CC0-1.0` · push 2026-12-21（批次9 core API 实测 2026-12-22T21:07:51+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/pinkbubblebubble_awesome-rsi.json`）
+- [ThreeSR/Awesome-Inference-Time-Scaling](https://github.com/ThreeSR/Awesome-Inference-Time-Scaling) — RSI 与 inference/test-time scaling/computing 论文清单。 — ⭐ 405 · `Python` · `MIT` · push 2026-12-22（批次9 core API 实测 2026-12-22T21:07:53+08:00，raw `reports/rsia-b9-raw-20261222/gh-core/ThreeSR_Awesome-Inference-Time-Scaling.json`）
 
 ## 博客与讨论
 
